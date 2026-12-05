@@ -9,8 +9,8 @@
       "Web Developer"
     ],
     "welcomeMessage": "Selamat Datang",
-    "shortBio": "Halo, saya M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.",
-    "avatarUrl": "./media/hero-portrait.jpg",
+    "shortBio": "Halo, saya  M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.",
+    "avatarUrl": "./media/hero-avatar-mxap5xxk-d83t.jpg",
     "hoverAvatarUrl": "",
     "primaryCtaLabel": "Lihat Karya",
     "secondaryCtaLabel": "Hubungi Saya",
@@ -20,7 +20,7 @@
     "fullName": "M. Hairul Jesri",
     "headline": "Simpel, presisi, dan berkarakter.",
     "bio": "Saya M. Hairul Jesri, fokus pada fotografi visual, desain kreatif, dan pengembangan web modern. Mengutamakan tampilan yang rapi dan pesan yang langsung tersampaikan.",
-    "profileImageUrl": "./media/hero-portrait.jpg",
+    "profileImageUrl": "./media/about-profile-mxapuh6i-k32l.jpg",
     "location": "Indonesia",
     "skills": [
       "Fotografi",
@@ -28,48 +28,43 @@
       "Web Developer"
     ],
     "hobbies": [
-      "Fotografi Jalanan",
       "Desain UI/UX",
-      "Eksplorasi Web"
+      "Eksplorasi Web",
+      "Foto Pemandangan"
     ],
-    "experiences": [],
+    "experiences": [
+      {
+        "id": "exp-1796493104608",
+        "role": "Pernah bekerja di bidang otomotif",
+        "company": "Bean27",
+        "period": "2025",
+        "description": ""
+      }
+    ],
     "organizations": [
       {
-        "id": "org-1",
-        "role": "Koordinator Media & Kreatif",
-        "organization": "Himpunan Mahasiswa",
-        "period": "2022 — 2024",
-        "description": "Mengelola publikasi visual dan dokumentasi organisasi."
+        "id": "org-1796492863151",
+        "role": "Anggota",
+        "organization": "OSIS SMAN 1 KUSAN HILIR",
+        "period": "2023 - 2024",
+        "description": "anggota"
       },
       {
-        "id": "org-2",
-        "role": "Anggota Aktif",
-        "organization": "Komunitas Fotografi & Desain",
-        "period": "2020 — Sekarang",
-        "description": "Kolaborasi pameran karya dan diskusi desain."
+        "id": "org-1796492931570",
+        "role": "Koordinator Sekbid Politik",
+        "organization": "OSIS SMAN 1 KUSAN HILIR",
+        "period": "2024 - 2025",
+        "description": "Ketua Pelaksana MPLS\nKetua Pelaksana LDKS "
       }
     ],
-    "education": [
-      {
-        "id": "edu-1",
-        "degree": "Pendidikan Tinggi / Sarjana",
-        "institution": "Perguruan Tinggi",
-        "period": "2020 — 2024"
-      },
-      {
-        "id": "edu-2",
-        "degree": "Sekolah Menengah Atas",
-        "institution": "SMA / SMK",
-        "period": "2017 — 2020"
-      }
-    ]
+    "education": []
   },
   "social": {
     "email": "mjesrikhirul@gmail.com",
-    "whatsapp": "https://wa.me/6281234567890",
-    "instagram": "https://instagram.com/",
-    "github": "https://github.com/sispresa",
-    "linkedin": "https://linkedin.com/",
+    "whatsapp": "https://wa.me/6285753213439",
+    "instagram": "https://instagram.com/mhmmdhjesri_7",
+    "github": "https://instagram.com/mhmmdhjesri_7",
+    "linkedin": "https://instagram.com/mhmmdhjesri_7",
     "behance": ""
   },
   "categories": [
