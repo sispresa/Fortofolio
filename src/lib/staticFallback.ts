@@ -1,9 +1,3 @@
-import heroPortraitImg from '../assets/images/hero_creative_portrait_1796485462845.jpg';
-import noirPavilionImg from '../assets/images/project_architecture_noir_1796485463542.jpg';
-import auraSpatialImg from '../assets/images/project_spatial_ui_1796485464629.jpg';
-import silverDrapeImg from '../assets/images/project_editorial_fashion_1796485464099.jpg';
-import auroraBrandImg from '../assets/images/project_digital_brand_1796485464151.jpg';
-import kineticAtriumImg from '../assets/images/project_kinetic_cinema_1796485465207.jpg';
 import type {
   AboutContent,
   AdminStats,
@@ -19,9 +13,10 @@ import type {
 interface StaticStoreSchema extends PortfolioPublicData {
   messages: ContactMessage[];
   passHash: string | null;
+  dirty?: boolean;
 }
 
-const STATIC_STORE_KEY = 'hairul_portfolio_static_store_v1';
+const STATIC_STORE_KEY = 'hairul_portfolio_static_store_v2';
 
 export function createStaticDefaultStore(): StaticStoreSchema {
   const now = new Date().toISOString();
@@ -34,7 +29,7 @@ export function createStaticDefaultStore(): StaticStoreSchema {
       welcomeMessage: 'Selamat Datang',
       shortBio:
         'Halo, saya M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.',
-      avatarUrl: heroPortraitImg,
+      avatarUrl: './media/hero-portrait.jpg',
       hoverAvatarUrl: '',
       primaryCtaLabel: 'Lihat Karya',
       secondaryCtaLabel: 'Hubungi Saya',
@@ -44,7 +39,7 @@ export function createStaticDefaultStore(): StaticStoreSchema {
       fullName: 'M. Hairul Jesri',
       headline: 'Simpel, presisi, dan berkarakter.',
       bio: 'Saya M. Hairul Jesri, fokus pada fotografi visual, desain kreatif, dan pengembangan web modern. Mengutamakan tampilan yang rapi dan pesan yang langsung tersampaikan.',
-      profileImageUrl: heroPortraitImg,
+      profileImageUrl: './media/hero-portrait.jpg',
       location: 'Indonesia',
       skills: ['Fotografi', 'Desain', 'Web Developer'],
       hobbies: ['Fotografi Jalanan', 'Desain UI/UX', 'Eksplorasi Web'],
@@ -84,7 +79,7 @@ export function createStaticDefaultStore(): StaticStoreSchema {
       email: 'mjesrikhirul@gmail.com',
       whatsapp: 'https://wa.me/6281234567890',
       instagram: 'https://instagram.com/',
-      github: 'https://github.com/',
+      github: 'https://github.com/sispresa',
       linkedin: 'https://linkedin.com/',
       behance: '',
     },
@@ -97,16 +92,16 @@ export function createStaticDefaultStore(): StaticStoreSchema {
           'Eksplorasi fotografi arsitektural pada paviliun beton minimalis saat senja biru dengan garis pencahayaan kobalt modern.',
         category: 'Fotografi',
         date: '2026-10-14',
-        coverImage: noirPavilionImg,
+        coverImage: './media/project-noir-pavilion.jpg',
         images: [
           {
             id: 'img-1a',
-            url: noirPavilionImg,
+            url: './media/project-noir-pavilion.jpg',
             caption: 'Fasad utama paviliun dengan pantulan simetris di atas kolam.',
           },
           {
             id: 'img-1b',
-            url: kineticAtriumImg,
+            url: './media/project-kinetic-atrium.jpg',
             caption: 'Studi pencahayaan atrium interior dengan berkas cahaya alami.',
           },
         ],
@@ -122,11 +117,11 @@ export function createStaticDefaultStore(): StaticStoreSchema {
           'Perancangan desain produk dan antarmuka kontroler audio spasial dengan dial presisi bercahaya biru elektrik.',
         category: 'Desain',
         date: '2026-08-22',
-        coverImage: auraSpatialImg,
+        coverImage: './media/project-aura-spatial.jpg',
         images: [
           {
             id: 'img-2a',
-            url: auraSpatialImg,
+            url: './media/project-aura-spatial.jpg',
             caption: 'Konsep perangkat keras dengan pencahayaan studio minimal.',
           },
         ],
@@ -142,11 +137,11 @@ export function createStaticDefaultStore(): StaticStoreSchema {
           'Seri fotografi editorial yang mengeksplorasi kontras tekstur kain metalik perak dengan pencahayaan studio terarah.',
         category: 'Fotografi',
         date: '2026-06-05',
-        coverImage: silverDrapeImg,
+        coverImage: './media/project-silver-drape.jpg',
         images: [
           {
             id: 'img-3a',
-            url: silverDrapeImg,
+            url: './media/project-silver-drape.jpg',
             caption: 'Siluet pencahayaan studio satu arah.',
           },
         ],
@@ -162,11 +157,11 @@ export function createStaticDefaultStore(): StaticStoreSchema {
           'Pengembangan website interaktif dan sistem identitas visual modern dengan tipografi geometris bersih.',
         category: 'Web Developer',
         date: '2026-04-18',
-        coverImage: auroraBrandImg,
+        coverImage: './media/project-aurora-brand.jpg',
         images: [
           {
             id: 'img-4a',
-            url: auroraBrandImg,
+            url: './media/project-aurora-brand.jpg',
             caption: 'Tampilan sistem identitas digital modern.',
           },
         ],
@@ -182,16 +177,16 @@ export function createStaticDefaultStore(): StaticStoreSchema {
           'Dokumentasi fotografi cahaya volumetrik di dalam ruang atrium monumental dengan komposisi simetris.',
         category: 'Fotografi',
         date: '2026-02-11',
-        coverImage: kineticAtriumImg,
+        coverImage: './media/project-kinetic-atrium.jpg',
         images: [
           {
             id: 'img-5a',
-            url: kineticAtriumImg,
+            url: './media/project-kinetic-atrium.jpg',
             caption: 'Komposisi cahaya vertikal di dalam atrium.',
           },
           {
             id: 'img-5b',
-            url: noirPavilionImg,
+            url: './media/project-noir-pavilion.jpg',
             caption: 'Eksterior lokasi pengambilan gambar saat senja.',
           },
         ],
@@ -203,15 +198,40 @@ export function createStaticDefaultStore(): StaticStoreSchema {
     ],
     messages: [],
     passHash: null,
+    dirty: false,
   };
 }
 
-function readStaticStore(): StaticStoreSchema {
+function readStaticStore(remoteData?: PortfolioPublicData | null): StaticStoreSchema {
   try {
     const raw = window.localStorage.getItem(STATIC_STORE_KEY);
-    if (!raw) return createStaticDefaultStore();
-    const parsed = JSON.parse(raw) as Partial<StaticStoreSchema>;
     const defaults = createStaticDefaultStore();
+
+    if (!raw) {
+      if (remoteData) {
+        return {
+          ...defaults,
+          ...remoteData,
+          messages: [],
+          passHash: null,
+          dirty: false,
+        };
+      }
+      return defaults;
+    }
+
+    const parsed = JSON.parse(raw) as Partial<StaticStoreSchema>;
+    // For visitors (or owner with no pending unpublished local edits), prefer remote published portfolio-data.json
+    if (remoteData && !parsed.dirty) {
+      return {
+        ...defaults,
+        ...remoteData,
+        messages: Array.isArray(parsed.messages) ? parsed.messages : [],
+        passHash: typeof parsed.passHash === 'string' ? parsed.passHash : null,
+        dirty: false,
+      };
+    }
+
     return {
       hero: { ...defaults.hero, ...parsed.hero },
       about: { ...defaults.about, ...parsed.about },
@@ -220,6 +240,7 @@ function readStaticStore(): StaticStoreSchema {
       projects: Array.isArray(parsed.projects) ? parsed.projects : defaults.projects,
       messages: Array.isArray(parsed.messages) ? parsed.messages : [],
       passHash: typeof parsed.passHash === 'string' ? parsed.passHash : null,
+      dirty: Boolean(parsed.dirty),
     };
   } catch {
     return createStaticDefaultStore();
@@ -230,7 +251,7 @@ function writeStaticStore(next: StaticStoreSchema): void {
   try {
     window.localStorage.setItem(STATIC_STORE_KEY, JSON.stringify(next));
   } catch {
-    // Storage quota exceeded — state remains in memory for session
+    // Storage quota exceeded — keep session responsive without crashing
   }
 }
 
@@ -257,8 +278,8 @@ async function hashText(text: string): Promise<string> {
   return `fnv-${(h >>> 0).toString(16)}`;
 }
 
-export function getStaticPortfolio(): PortfolioPublicData {
-  const store = readStaticStore();
+export function getStaticPortfolio(remoteData?: PortfolioPublicData | null): PortfolioPublicData {
+  const store = readStaticStore(remoteData);
   return {
     hero: store.hero,
     about: store.about,
@@ -266,6 +287,26 @@ export function getStaticPortfolio(): PortfolioPublicData {
     categories: store.categories,
     projects: [...store.projects].sort((a, b) => a.sortOrder - b.sortOrder),
   };
+}
+
+export function hasPendingStaticChanges(): boolean {
+  try {
+    const raw = window.localStorage.getItem(STATIC_STORE_KEY);
+    if (!raw) return false;
+    const parsed = JSON.parse(raw) as Partial<StaticStoreSchema>;
+    return Boolean(parsed.dirty);
+  } catch {
+    return false;
+  }
+}
+
+export function markStaticStoreSynced(published: PortfolioPublicData): void {
+  const store = readStaticStore();
+  writeStaticStore({
+    ...store,
+    ...published,
+    dirty: false,
+  });
 }
 
 export function saveStaticContactMessage(payload: {
@@ -338,29 +379,66 @@ export function getStaticAdminOverview(): { stats: AdminStats; messages: Contact
   };
 }
 
-export function readFilesAsDataUrls(
+async function compressImageFile(file: File): Promise<string> {
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const src = String(reader.result || '');
+      // Preserve animated GIFs directly
+      if (file.type === 'image/gif') {
+        resolve(src);
+        return;
+      }
+      const img = new Image();
+      img.onload = () => {
+        const maxSide = 1440;
+        let { width, height } = img;
+        if (width > maxSide || height > maxSide) {
+          if (width >= height) {
+            height = Math.round((height * maxSide) / width);
+            width = maxSide;
+          } else {
+            width = Math.round((width * maxSide) / height);
+            height = maxSide;
+          }
+        }
+        const canvas = document.createElement('canvas');
+        canvas.width = width;
+        canvas.height = height;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) {
+          resolve(src);
+          return;
+        }
+        ctx.drawImage(img, 0, 0, width, height);
+        const outType = file.type === 'image/png' ? 'image/webp' : 'image/jpeg';
+        resolve(canvas.toDataURL(outType, 0.84));
+      };
+      img.onerror = () => resolve(src);
+      img.src = src;
+    };
+    reader.onerror = () => reject(new Error(`Gagal membaca file ${file.name}`));
+    reader.readAsDataURL(file);
+  });
+}
+
+export async function readFilesAsDataUrls(
   files: File[],
   onProgress: (percent: number) => void
 ): Promise<{ id: string; url: string; filename: string; size: number }[]> {
-  return Promise.all(
-    files.map(
-      (file, idx) =>
-        new Promise<{ id: string; url: string; filename: string; size: number }>((resolve, reject) => {
-          const reader = new FileReader();
-          reader.onload = () => {
-            onProgress(Math.round(((idx + 1) / files.length) * 100));
-            resolve({
-              id: makeId('img'),
-              url: String(reader.result || ''),
-              filename: file.name,
-              size: file.size,
-            });
-          };
-          reader.onerror = () => reject(new Error(`Gagal membaca file ${file.name}`));
-          reader.readAsDataURL(file);
-        })
-    )
-  );
+  const results: { id: string; url: string; filename: string; size: number }[] = [];
+  for (let i = 0; i < files.length; i++) {
+    const file = files[i];
+    const url = await compressImageFile(file);
+    results.push({
+      id: makeId('img'),
+      url,
+      filename: file.name,
+      size: file.size,
+    });
+    onProgress(Math.round(((i + 1) / files.length) * 100));
+  }
+  return results;
 }
 
 export function createStaticProject(payload: {
@@ -392,6 +470,7 @@ export function createStaticProject(payload: {
     updatedAt: now,
   };
   store.projects = [project, ...store.projects];
+  store.dirty = true;
   writeStaticStore(store);
   return { project, categories: store.categories };
 }
@@ -420,6 +499,7 @@ export function updateStaticProject(
     updatedAt: new Date().toISOString(),
   };
   store.projects[idx] = updated;
+  store.dirty = true;
   writeStaticStore(store);
   return { project: updated, categories: store.categories };
 }
@@ -434,6 +514,7 @@ export function reorderStaticProjects(orderedIds: string[]): { projects: Portfol
       return nextOrder !== undefined ? { ...p, sortOrder: nextOrder } : p;
     })
     .sort((a, b) => a.sortOrder - b.sortOrder);
+  store.dirty = true;
   writeStaticStore(store);
   return { projects: store.projects };
 }
@@ -441,6 +522,7 @@ export function reorderStaticProjects(orderedIds: string[]): { projects: Portfol
 export function deleteStaticProject(id: string): { ok: boolean } {
   const store = readStaticStore();
   store.projects = store.projects.filter((p) => p.id !== id);
+  store.dirty = true;
   writeStaticStore(store);
   return { ok: true };
 }
@@ -449,6 +531,7 @@ export function addStaticCategory(name: string): { categories: string[] } {
   const store = readStaticStore();
   if (!store.categories.some((c) => c.toLowerCase() === name.toLowerCase())) {
     store.categories.push(name);
+    store.dirty = true;
     writeStaticStore(store);
   }
   return { categories: store.categories };
@@ -457,6 +540,7 @@ export function addStaticCategory(name: string): { categories: string[] } {
 export function removeStaticCategory(name: string): { categories: string[] } {
   const store = readStaticStore();
   store.categories = store.categories.filter((c) => c.toLowerCase() !== name.toLowerCase());
+  store.dirty = true;
   writeStaticStore(store);
   return { categories: store.categories };
 }
@@ -464,6 +548,7 @@ export function removeStaticCategory(name: string): { categories: string[] } {
 export function updateStaticHero(hero: HeroContent): { hero: HeroContent } {
   const store = readStaticStore();
   store.hero = hero;
+  store.dirty = true;
   writeStaticStore(store);
   return { hero: store.hero };
 }
@@ -471,6 +556,7 @@ export function updateStaticHero(hero: HeroContent): { hero: HeroContent } {
 export function updateStaticAbout(about: AboutContent): { about: AboutContent } {
   const store = readStaticStore();
   store.about = about;
+  store.dirty = true;
   writeStaticStore(store);
   return { about: store.about };
 }
@@ -478,6 +564,7 @@ export function updateStaticAbout(about: AboutContent): { about: AboutContent } 
 export function updateStaticSocial(social: SocialLinks): { social: SocialLinks } {
   const store = readStaticStore();
   store.social = social;
+  store.dirty = true;
   writeStaticStore(store);
   return { social: store.social };
 }

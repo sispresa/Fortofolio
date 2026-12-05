@@ -79,9 +79,22 @@ async function parseJson<T>(res: Response): Promise<T> {
   return data as T;
 }
 
+async function fetchPublishedJson(): Promise<PortfolioPublicData | null> {
+  try {
+    const res = await fetch(`./portfolio-data.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) return null;
+    const ct = res.headers.get('content-type') || '';
+    if (!ct.includes('application/json')) return null;
+    return (await res.json()) as PortfolioPublicData;
+  } catch {
+    return null;
+  }
+}
+
 export async function fetchPortfolio(): Promise<PortfolioPublicData> {
   if (backendAvailable === false) {
-    return getStaticPortfolio();
+    const remote = await fetchPublishedJson();
+    return getStaticPortfolio(remote);
   }
   try {
     const res = await fetch('/api/portfolio');
@@ -90,7 +103,8 @@ export async function fetchPortfolio(): Promise<PortfolioPublicData> {
     return data;
   } catch {
     backendAvailable = false;
-    return getStaticPortfolio();
+    const remote = await fetchPublishedJson();
+    return getStaticPortfolio(remote);
   }
 }
 

@@ -1,0 +1,187 @@
+{
+  "hero": {
+    "brandName": "M. Hairul Jesri",
+    "ownerName": "M. Hairul Jesri",
+    "profession": "Fotografi · Desain · Web Developer",
+    "rotatingRoles": [
+      "Fotografi",
+      "Desain",
+      "Web Developer"
+    ],
+    "welcomeMessage": "Selamat Datang",
+    "shortBio": "Halo, saya M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.",
+    "avatarUrl": "./media/hero-portrait.jpg",
+    "hoverAvatarUrl": "",
+    "primaryCtaLabel": "Lihat Karya",
+    "secondaryCtaLabel": "Hubungi Saya",
+    "availabilityText": "Tersedia untuk kolaborasi kreatif"
+  },
+  "about": {
+    "fullName": "M. Hairul Jesri",
+    "headline": "Simpel, presisi, dan berkarakter.",
+    "bio": "Saya M. Hairul Jesri, fokus pada fotografi visual, desain kreatif, dan pengembangan web modern. Mengutamakan tampilan yang rapi dan pesan yang langsung tersampaikan.",
+    "profileImageUrl": "./media/hero-portrait.jpg",
+    "location": "Indonesia",
+    "skills": [
+      "Fotografi",
+      "Desain",
+      "Web Developer"
+    ],
+    "hobbies": [
+      "Fotografi Jalanan",
+      "Desain UI/UX",
+      "Eksplorasi Web"
+    ],
+    "experiences": [],
+    "organizations": [
+      {
+        "id": "org-1",
+        "role": "Koordinator Media & Kreatif",
+        "organization": "Himpunan Mahasiswa",
+        "period": "2022 — 2024",
+        "description": "Mengelola publikasi visual dan dokumentasi organisasi."
+      },
+      {
+        "id": "org-2",
+        "role": "Anggota Aktif",
+        "organization": "Komunitas Fotografi & Desain",
+        "period": "2020 — Sekarang",
+        "description": "Kolaborasi pameran karya dan diskusi desain."
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "degree": "Pendidikan Tinggi / Sarjana",
+        "institution": "Perguruan Tinggi",
+        "period": "2020 — 2024"
+      },
+      {
+        "id": "edu-2",
+        "degree": "Sekolah Menengah Atas",
+        "institution": "SMA / SMK",
+        "period": "2017 — 2020"
+      }
+    ]
+  },
+  "social": {
+    "email": "mjesrikhirul@gmail.com",
+    "whatsapp": "https://wa.me/6281234567890",
+    "instagram": "https://instagram.com/",
+    "github": "https://github.com/sispresa",
+    "linkedin": "https://linkedin.com/",
+    "behance": ""
+  },
+  "categories": [
+    "Fotografi",
+    "Desain",
+    "Web Developer"
+  ],
+  "projects": [
+    {
+      "id": "proj-noir-pavilion",
+      "title": "Noir Pavilion — Blue Hour Series",
+      "description": "Eksplorasi fotografi arsitektural pada paviliun beton minimalis saat senja biru dengan garis pencahayaan kobalt modern.",
+      "category": "Fotografi",
+      "date": "2026-10-14",
+      "coverImage": "./media/project-noir-pavilion.jpg",
+      "images": [
+        {
+          "id": "img-1a",
+          "url": "./media/project-noir-pavilion.jpg",
+          "caption": "Fasad utama paviliun dengan pantulan simetris di atas kolam."
+        },
+        {
+          "id": "img-1b",
+          "url": "./media/project-kinetic-atrium.jpg",
+          "caption": "Studi pencahayaan atrium interior dengan berkas cahaya alami."
+        }
+      ],
+      "client": "Eksplorasi Mandiri",
+      "sortOrder": 0,
+      "createdAt": "2026-12-05T00:00:00.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "id": "proj-aura-spatial",
+      "title": "Aura Spatial Hardware & Interface",
+      "description": "Perancangan desain produk dan antarmuka kontroler audio spasial dengan dial presisi bercahaya biru elektrik.",
+      "category": "Desain",
+      "date": "2026-08-22",
+      "coverImage": "./media/project-aura-spatial.jpg",
+      "images": [
+        {
+          "id": "img-2a",
+          "url": "./media/project-aura-spatial.jpg",
+          "caption": "Konsep perangkat keras dengan pencahayaan studio minimal."
+        }
+      ],
+      "client": "Studio Konsep",
+      "sortOrder": 1,
+      "createdAt": "2026-12-05T00:00:00.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "id": "proj-silver-drape",
+      "title": "Chiaroscuro Metallic Editorial",
+      "description": "Seri fotografi editorial yang mengeksplorasi kontras tekstur kain metalik perak dengan pencahayaan studio terarah.",
+      "category": "Fotografi",
+      "date": "2026-06-05",
+      "coverImage": "./media/project-silver-drape.jpg",
+      "images": [
+        {
+          "id": "img-3a",
+          "url": "./media/project-silver-drape.jpg",
+          "caption": "Siluet pencahayaan studio satu arah."
+        }
+      ],
+      "client": "Editorial Visual",
+      "sortOrder": 2,
+      "createdAt": "2026-12-05T00:00:00.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "id": "proj-aurora-identity",
+      "title": "Aurora Web & Brand System",
+      "description": "Pengembangan website interaktif dan sistem identitas visual modern dengan tipografi geometris bersih.",
+      "category": "Web Developer",
+      "date": "2026-04-18",
+      "coverImage": "./media/project-aurora-brand.jpg",
+      "images": [
+        {
+          "id": "img-4a",
+          "url": "./media/project-aurora-brand.jpg",
+          "caption": "Tampilan sistem identitas digital modern."
+        }
+      ],
+      "client": "Brand Collective",
+      "sortOrder": 3,
+      "createdAt": "2026-12-05T00:00:00.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    },
+    {
+      "id": "proj-kinetic-atrium",
+      "title": "Kinetic Light — Architectural Capture",
+      "description": "Dokumentasi fotografi cahaya volumetrik di dalam ruang atrium monumental dengan komposisi simetris.",
+      "category": "Fotografi",
+      "date": "2026-02-11",
+      "coverImage": "./media/project-kinetic-atrium.jpg",
+      "images": [
+        {
+          "id": "img-5a",
+          "url": "./media/project-kinetic-atrium.jpg",
+          "caption": "Komposisi cahaya vertikal di dalam atrium."
+        },
+        {
+          "id": "img-5b",
+          "url": "./media/project-noir-pavilion.jpg",
+          "caption": "Eksterior lokasi pengambilan gambar saat senja."
+        }
+      ],
+      "client": "Eksplorasi Visual",
+      "sortOrder": 4,
+      "createdAt": "2026-12-05T00:00:00.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
+    }
+  ]
+}

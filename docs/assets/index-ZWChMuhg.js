@@ -21955,6 +21955,26 @@ var ChevronRight = createLucideIcon("chevron-right", [["path", {
 * This source code is licensed under the ISC license.
 * See the LICENSE file in the root directory of this source tree.
 */
+var CloudUpload = createLucideIcon("cloud-upload", [
+	["path", {
+		d: "M12 13v8",
+		key: "1l5pq0"
+	}],
+	["path", {
+		d: "M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242",
+		key: "1pljnt"
+	}],
+	["path", {
+		d: "m8 17 4-4 4 4",
+		key: "1quai1"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
 var Copy = createLucideIcon("copy", [["rect", {
 	width: "14",
 	height: "14",
@@ -21967,6 +21987,46 @@ var Copy = createLucideIcon("copy", [["rect", {
 	d: "M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2",
 	key: "zix9uf"
 }]]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var Download = createLucideIcon("download", [
+	["path", {
+		d: "M12 15V3",
+		key: "m9g1x1"
+	}],
+	["path", {
+		d: "M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4",
+		key: "ih7n3h"
+	}],
+	["path", {
+		d: "m7 10 5 5 5-5",
+		key: "brsn70"
+	}]
+]);
+/**
+* @license lucide-react v0.546.0 - ISC
+*
+* This source code is licensed under the ISC license.
+* See the LICENSE file in the root directory of this source tree.
+*/
+var ExternalLink = createLucideIcon("external-link", [
+	["path", {
+		d: "M15 3h6v6",
+		key: "1q9fwt"
+	}],
+	["path", {
+		d: "M10 14 21 3",
+		key: "gplh6r"
+	}],
+	["path", {
+		d: "M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6",
+		key: "a6xqqp"
+	}]
+]);
 /**
 * @license lucide-react v0.546.0 - ISC
 *
@@ -22400,20 +22460,8 @@ var ZoomOut = createLucideIcon("zoom-out", [
 		key: "durymu"
 	}]
 ]);
-// src/assets/images/hero_creative_portrait_1796485462845.jpg
-var hero_creative_portrait_1796485462845_default = new URL("hero_creative_portrait_1796485462845-ClFlqgEI.jpg", import.meta.url).href;
-// src/assets/images/project_architecture_noir_1796485463542.jpg
-var project_architecture_noir_1796485463542_default = new URL("project_architecture_noir_1796485463542-9nac5BTx.jpg", import.meta.url).href;
-// src/assets/images/project_spatial_ui_1796485464629.jpg
-var project_spatial_ui_1796485464629_default = new URL("project_spatial_ui_1796485464629-C1yBMuvE.jpg", import.meta.url).href;
-// src/assets/images/project_editorial_fashion_1796485464099.jpg
-var project_editorial_fashion_1796485464099_default = new URL("project_editorial_fashion_1796485464099-D8udziyJ.jpg", import.meta.url).href;
-// src/assets/images/project_digital_brand_1796485464151.jpg
-var project_digital_brand_1796485464151_default = new URL("project_digital_brand_1796485464151-DDtMOVx-.jpg", import.meta.url).href;
-// src/assets/images/project_kinetic_cinema_1796485465207.jpg
-var project_kinetic_cinema_1796485465207_default = new URL("project_kinetic_cinema_1796485465207-BodTXqiE.jpg", import.meta.url).href;
 // src/lib/staticFallback.ts
-var STATIC_STORE_KEY = "hairul_portfolio_static_store_v1";
+var STATIC_STORE_KEY = "hairul_portfolio_static_store_v2";
 function createStaticDefaultStore() {
 	const now = (/* @__PURE__ */ new Date()).toISOString();
 	return {
@@ -22428,7 +22476,7 @@ function createStaticDefaultStore() {
 			],
 			welcomeMessage: "Selamat Datang",
 			shortBio: "Halo, saya M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.",
-			avatarUrl: hero_creative_portrait_1796485462845_default,
+			avatarUrl: "./media/hero-portrait.jpg",
 			hoverAvatarUrl: "",
 			primaryCtaLabel: "Lihat Karya",
 			secondaryCtaLabel: "Hubungi Saya",
@@ -22438,7 +22486,7 @@ function createStaticDefaultStore() {
 			fullName: "M. Hairul Jesri",
 			headline: "Simpel, presisi, dan berkarakter.",
 			bio: "Saya M. Hairul Jesri, fokus pada fotografi visual, desain kreatif, dan pengembangan web modern. Mengutamakan tampilan yang rapi dan pesan yang langsung tersampaikan.",
-			profileImageUrl: hero_creative_portrait_1796485462845_default,
+			profileImageUrl: "./media/hero-portrait.jpg",
 			location: "Indonesia",
 			skills: [
 				"Fotografi",
@@ -22480,7 +22528,7 @@ function createStaticDefaultStore() {
 			email: "mjesrikhirul@gmail.com",
 			whatsapp: "https://wa.me/6281234567890",
 			instagram: "https://instagram.com/",
-			github: "https://github.com/",
+			github: "https://github.com/sispresa",
 			linkedin: "https://linkedin.com/",
 			behance: ""
 		},
@@ -22496,14 +22544,14 @@ function createStaticDefaultStore() {
 				description: "Eksplorasi fotografi arsitektural pada paviliun beton minimalis saat senja biru dengan garis pencahayaan kobalt modern.",
 				category: "Fotografi",
 				date: "2026-10-14",
-				coverImage: project_architecture_noir_1796485463542_default,
+				coverImage: "./media/project-noir-pavilion.jpg",
 				images: [{
 					id: "img-1a",
-					url: project_architecture_noir_1796485463542_default,
+					url: "./media/project-noir-pavilion.jpg",
 					caption: "Fasad utama paviliun dengan pantulan simetris di atas kolam."
 				}, {
 					id: "img-1b",
-					url: project_kinetic_cinema_1796485465207_default,
+					url: "./media/project-kinetic-atrium.jpg",
 					caption: "Studi pencahayaan atrium interior dengan berkas cahaya alami."
 				}],
 				client: "Eksplorasi Mandiri",
@@ -22517,10 +22565,10 @@ function createStaticDefaultStore() {
 				description: "Perancangan desain produk dan antarmuka kontroler audio spasial dengan dial presisi bercahaya biru elektrik.",
 				category: "Desain",
 				date: "2026-08-22",
-				coverImage: project_spatial_ui_1796485464629_default,
+				coverImage: "./media/project-aura-spatial.jpg",
 				images: [{
 					id: "img-2a",
-					url: project_spatial_ui_1796485464629_default,
+					url: "./media/project-aura-spatial.jpg",
 					caption: "Konsep perangkat keras dengan pencahayaan studio minimal."
 				}],
 				client: "Studio Konsep",
@@ -22534,10 +22582,10 @@ function createStaticDefaultStore() {
 				description: "Seri fotografi editorial yang mengeksplorasi kontras tekstur kain metalik perak dengan pencahayaan studio terarah.",
 				category: "Fotografi",
 				date: "2026-06-05",
-				coverImage: project_editorial_fashion_1796485464099_default,
+				coverImage: "./media/project-silver-drape.jpg",
 				images: [{
 					id: "img-3a",
-					url: project_editorial_fashion_1796485464099_default,
+					url: "./media/project-silver-drape.jpg",
 					caption: "Siluet pencahayaan studio satu arah."
 				}],
 				client: "Editorial Visual",
@@ -22551,10 +22599,10 @@ function createStaticDefaultStore() {
 				description: "Pengembangan website interaktif dan sistem identitas visual modern dengan tipografi geometris bersih.",
 				category: "Web Developer",
 				date: "2026-04-18",
-				coverImage: project_digital_brand_1796485464151_default,
+				coverImage: "./media/project-aurora-brand.jpg",
 				images: [{
 					id: "img-4a",
-					url: project_digital_brand_1796485464151_default,
+					url: "./media/project-aurora-brand.jpg",
 					caption: "Tampilan sistem identitas digital modern."
 				}],
 				client: "Brand Collective",
@@ -22568,14 +22616,14 @@ function createStaticDefaultStore() {
 				description: "Dokumentasi fotografi cahaya volumetrik di dalam ruang atrium monumental dengan komposisi simetris.",
 				category: "Fotografi",
 				date: "2026-02-11",
-				coverImage: project_kinetic_cinema_1796485465207_default,
+				coverImage: "./media/project-kinetic-atrium.jpg",
 				images: [{
 					id: "img-5a",
-					url: project_kinetic_cinema_1796485465207_default,
+					url: "./media/project-kinetic-atrium.jpg",
 					caption: "Komposisi cahaya vertikal di dalam atrium."
 				}, {
 					id: "img-5b",
-					url: project_architecture_noir_1796485463542_default,
+					url: "./media/project-noir-pavilion.jpg",
 					caption: "Eksterior lokasi pengambilan gambar saat senja."
 				}],
 				client: "Eksplorasi Visual",
@@ -22585,15 +22633,32 @@ function createStaticDefaultStore() {
 			}
 		],
 		messages: [],
-		passHash: null
+		passHash: null,
+		dirty: false
 	};
 }
-function readStaticStore() {
+function readStaticStore(remoteData) {
 	try {
 		const raw = window.localStorage.getItem(STATIC_STORE_KEY);
-		if (!raw) return createStaticDefaultStore();
-		const parsed = JSON.parse(raw);
 		const defaults = createStaticDefaultStore();
+		if (!raw) {
+			if (remoteData) return {
+				...defaults,
+				...remoteData,
+				messages: [],
+				passHash: null,
+				dirty: false
+			};
+			return defaults;
+		}
+		const parsed = JSON.parse(raw);
+		if (remoteData && !parsed.dirty) return {
+			...defaults,
+			...remoteData,
+			messages: Array.isArray(parsed.messages) ? parsed.messages : [],
+			passHash: typeof parsed.passHash === "string" ? parsed.passHash : null,
+			dirty: false
+		};
 		return {
 			hero: {
 				...defaults.hero,
@@ -22610,7 +22675,8 @@ function readStaticStore() {
 			categories: Array.isArray(parsed.categories) ? parsed.categories : defaults.categories,
 			projects: Array.isArray(parsed.projects) ? parsed.projects : defaults.projects,
 			messages: Array.isArray(parsed.messages) ? parsed.messages : [],
-			passHash: typeof parsed.passHash === "string" ? parsed.passHash : null
+			passHash: typeof parsed.passHash === "string" ? parsed.passHash : null,
+			dirty: Boolean(parsed.dirty)
 		};
 	} catch {
 		return createStaticDefaultStore();
@@ -22638,8 +22704,8 @@ async function hashText(text) {
 	}
 	return `fnv-${(h >>> 0).toString(16)}`;
 }
-function getStaticPortfolio() {
-	const store = readStaticStore();
+function getStaticPortfolio(remoteData) {
+	const store = readStaticStore(remoteData);
 	return {
 		hero: store.hero,
 		about: store.about,
@@ -22647,6 +22713,23 @@ function getStaticPortfolio() {
 		categories: store.categories,
 		projects: [...store.projects].sort((a, b) => a.sortOrder - b.sortOrder)
 	};
+}
+function hasPendingStaticChanges() {
+	try {
+		const raw = window.localStorage.getItem(STATIC_STORE_KEY);
+		if (!raw) return false;
+		const parsed = JSON.parse(raw);
+		return Boolean(parsed.dirty);
+	} catch {
+		return false;
+	}
+}
+function markStaticStoreSynced(published) {
+	writeStaticStore({
+		...readStaticStore(),
+		...published,
+		dirty: false
+	});
 }
 function saveStaticContactMessage(payload) {
 	const store = readStaticStore();
@@ -22701,21 +22784,61 @@ function getStaticAdminOverview() {
 		messages: store.messages
 	};
 }
-function readFilesAsDataUrls(files, onProgress) {
-	return Promise.all(files.map((file, idx) => new Promise((resolve, reject) => {
+async function compressImageFile(file) {
+	return new Promise((resolve, reject) => {
 		const reader = new FileReader();
 		reader.onload = () => {
-			onProgress(Math.round((idx + 1) / files.length * 100));
-			resolve({
-				id: makeId("img"),
-				url: String(reader.result || ""),
-				filename: file.name,
-				size: file.size
-			});
+			const src = String(reader.result || "");
+			if (file.type === "image/gif") {
+				resolve(src);
+				return;
+			}
+			const img = new Image();
+			img.onload = () => {
+				const maxSide = 1440;
+				let { width, height } = img;
+				if (width > maxSide || height > maxSide) {
+					if (width >= height) {
+						height = Math.round(height * maxSide / width);
+						width = maxSide;
+					} else {
+						width = Math.round(width * maxSide / height);
+						height = maxSide;
+					}
+				}
+				const canvas = document.createElement("canvas");
+				canvas.width = width;
+				canvas.height = height;
+				const ctx = canvas.getContext("2d");
+				if (!ctx) {
+					resolve(src);
+					return;
+				}
+				ctx.drawImage(img, 0, 0, width, height);
+				const outType = file.type === "image/png" ? "image/webp" : "image/jpeg";
+				resolve(canvas.toDataURL(outType, .84));
+			};
+			img.onerror = () => resolve(src);
+			img.src = src;
 		};
 		reader.onerror = () => reject(/* @__PURE__ */ new Error(`Gagal membaca file ${file.name}`));
 		reader.readAsDataURL(file);
-	})));
+	});
+}
+async function readFilesAsDataUrls(files, onProgress) {
+	const results = [];
+	for (let i = 0; i < files.length; i++) {
+		const file = files[i];
+		const url = await compressImageFile(file);
+		results.push({
+			id: makeId("img"),
+			url,
+			filename: file.name,
+			size: file.size
+		});
+		onProgress(Math.round((i + 1) / files.length * 100));
+	}
+	return results;
 }
 function createStaticProject(payload) {
 	const store = readStaticStore();
@@ -22736,6 +22859,7 @@ function createStaticProject(payload) {
 		updatedAt: now
 	};
 	store.projects = [project, ...store.projects];
+	store.dirty = true;
 	writeStaticStore(store);
 	return {
 		project,
@@ -22753,6 +22877,7 @@ function updateStaticProject(id, payload) {
 		updatedAt: (/* @__PURE__ */ new Date()).toISOString()
 	};
 	store.projects[idx] = updated;
+	store.dirty = true;
 	writeStaticStore(store);
 	return {
 		project: updated,
@@ -22770,12 +22895,14 @@ function reorderStaticProjects(orderedIds) {
 			sortOrder: nextOrder
 		} : p;
 	}).sort((a, b) => a.sortOrder - b.sortOrder);
+	store.dirty = true;
 	writeStaticStore(store);
 	return { projects: store.projects };
 }
 function deleteStaticProject(id) {
 	const store = readStaticStore();
 	store.projects = store.projects.filter((p) => p.id !== id);
+	store.dirty = true;
 	writeStaticStore(store);
 	return { ok: true };
 }
@@ -22783,6 +22910,7 @@ function addStaticCategory(name) {
 	const store = readStaticStore();
 	if (!store.categories.some((c) => c.toLowerCase() === name.toLowerCase())) {
 		store.categories.push(name);
+		store.dirty = true;
 		writeStaticStore(store);
 	}
 	return { categories: store.categories };
@@ -22790,24 +22918,28 @@ function addStaticCategory(name) {
 function removeStaticCategory(name) {
 	const store = readStaticStore();
 	store.categories = store.categories.filter((c) => c.toLowerCase() !== name.toLowerCase());
+	store.dirty = true;
 	writeStaticStore(store);
 	return { categories: store.categories };
 }
 function updateStaticHero(hero) {
 	const store = readStaticStore();
 	store.hero = hero;
+	store.dirty = true;
 	writeStaticStore(store);
 	return { hero: store.hero };
 }
 function updateStaticAbout(about) {
 	const store = readStaticStore();
 	store.about = about;
+	store.dirty = true;
 	writeStaticStore(store);
 	return { about: store.about };
 }
 function updateStaticSocial(social) {
 	const store = readStaticStore();
 	store.social = social;
+	store.dirty = true;
 	writeStaticStore(store);
 	return { social: store.social };
 }
@@ -22852,15 +22984,25 @@ async function parseJson(res) {
 	}
 	return data;
 }
+async function fetchPublishedJson() {
+	try {
+		const res = await fetch(`./portfolio-data.json?t=${Date.now()}`, { cache: "no-store" });
+		if (!res.ok) return null;
+		if (!(res.headers.get("content-type") || "").includes("application/json")) return null;
+		return await res.json();
+	} catch {
+		return null;
+	}
+}
 async function fetchPortfolio() {
-	if (backendAvailable === false) return getStaticPortfolio();
+	if (backendAvailable === false) return getStaticPortfolio(await fetchPublishedJson());
 	try {
 		const data = await parseJson(await fetch("/api/portfolio"));
 		backendAvailable = true;
 		return data;
 	} catch {
 		backendAvailable = false;
-		return getStaticPortfolio();
+		return getStaticPortfolio(await fetchPublishedJson());
 	}
 }
 async function sendContactMessage(payload) {
@@ -23051,6 +23193,201 @@ async function deleteMessage(token, id) {
 		method: "DELETE",
 		headers: { Authorization: `Bearer ${token}` }
 	}));
+}
+// src/lib/githubSync.ts
+function parseDataUrl(dataUrl) {
+	const match = /^data:(image\/[a-zA-Z0-9.+-]+);base64,(.+)$/.exec(dataUrl);
+	if (!match) return null;
+	const mime = match[1].toLowerCase();
+	return {
+		mime,
+		base64: match[2],
+		ext: {
+			"image/jpeg": "jpg",
+			"image/jpg": "jpg",
+			"image/png": "png",
+			"image/webp": "webp",
+			"image/gif": "gif",
+			"image/avif": "avif"
+		}[mime] || "jpg"
+	};
+}
+async function fetchLocalUploadAsBase64(url) {
+	const res = await fetch(url);
+	if (!res.ok) throw new Error(`Gagal membaca file gambar lokal: ${url}`);
+	const blob = await res.blob();
+	const extMatch = /\.([a-zA-Z0-9]+)$/.exec(url.split("?")[0]);
+	const ext = extMatch ? extMatch[1].toLowerCase() : "jpg";
+	return {
+		base64: await new Promise((resolve, reject) => {
+			const reader = new FileReader();
+			reader.onload = () => {
+				const str = String(reader.result || "");
+				const idx = str.indexOf(",");
+				resolve(idx >= 0 ? str.slice(idx + 1) : "");
+			};
+			reader.onerror = () => reject(/* @__PURE__ */ new Error("Gagal membaca data biner gambar."));
+			reader.readAsDataURL(blob);
+		}),
+		ext
+	};
+}
+async function githubRequest(url, token, options = {}) {
+	const res = await fetch(url, {
+		...options,
+		headers: {
+			Accept: "application/vnd.github+json",
+			Authorization: `Bearer ${token}`,
+			"X-GitHub-Api-Version": "2022-11-28",
+			...options.body ? { "Content-Type": "application/json" } : {},
+			...options.headers || {}
+		}
+	});
+	const data = await res.json().catch(() => ({}));
+	if (!res.ok) {
+		const rawMsg = typeof data.message === "string" ? data.message : `HTTP ${res.status}`;
+		if (res.status === 401) throw new Error("Token GitHub tidak valid atau sudah kedaluwarsa.");
+		if (res.status === 403) throw new Error("Token tidak memiliki izin menulis ke repositori. Aktifkan izin \"Contents: Read and write\".");
+		if (res.status === 404) throw new Error("Repositori, branch, atau akses token tidak ditemukan. Periksa Username, Nama Repo, dan Branch.");
+		throw new Error(`GitHub API gagal: ${rawMsg}`);
+	}
+	return data;
+}
+function encodeUtf8Base64(text) {
+	const bytes = new TextEncoder().encode(text);
+	let binary = "";
+	const chunkSize = 32768;
+	for (let i = 0; i < bytes.length; i += chunkSize) {
+		const chunk = bytes.subarray(i, i + chunkSize);
+		binary += String.fromCharCode(...chunk);
+	}
+	return btoa(binary);
+}
+async function publishPortfolioToGitHub({ owner, repo, branch, token, portfolio, onStatus }) {
+	const cleanOwner = owner.trim();
+	const cleanRepo = repo.trim();
+	const cleanBranch = branch.trim() || "main";
+	const cleanToken = token.trim();
+	if (!cleanOwner || !cleanRepo || !cleanToken) throw new Error("Username, nama repositori, dan token GitHub wajib diisi.");
+	const baseApi = `https://api.github.com/repos/${encodeURIComponent(cleanOwner)}/${encodeURIComponent(cleanRepo)}`;
+	onStatus?.("Menghubungkan ke repositori GitHub...");
+	const latestCommitSha = (await githubRequest(`${baseApi}/git/ref/heads/${encodeURIComponent(cleanBranch)}`, cleanToken)).object.sha;
+	const baseTreeSha = (await githubRequest(`${baseApi}/git/commits/${latestCommitSha}`, cleanToken)).tree.sha;
+	const nextPortfolio = JSON.parse(JSON.stringify(portfolio));
+	const urlMap = /* @__PURE__ */ new Map();
+	const treeEntries = [];
+	const stageMediaUrlIfLocal = async (rawUrl, hintName) => {
+		if (!rawUrl) return "";
+		if (urlMap.has(rawUrl)) return urlMap.get(rawUrl);
+		const isDataUrl = rawUrl.startsWith("data:image/");
+		const isServerUpload = rawUrl.startsWith("/uploads/");
+		if (!isDataUrl && !isServerUpload) return rawUrl;
+		let base64 = "";
+		let ext = "jpg";
+		if (isDataUrl) {
+			const parsed = parseDataUrl(rawUrl);
+			if (!parsed) return rawUrl;
+			base64 = parsed.base64;
+			ext = parsed.ext;
+		} else {
+			const fetched = await fetchLocalUploadAsBase64(rawUrl);
+			base64 = fetched.base64;
+			ext = fetched.ext;
+		}
+		const filename = `${hintName.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 32) || "foto"}-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}.${ext}`;
+		const publicPath = `./media/${filename}`;
+		onStatus?.(`Mengunggah foto "${filename}" ke GitHub...`);
+		const blobResp = await githubRequest(`${baseApi}/git/blobs`, cleanToken, {
+			method: "POST",
+			body: JSON.stringify({
+				content: base64,
+				encoding: "base64"
+			})
+		});
+		treeEntries.push({
+			path: `docs/media/${filename}`,
+			mode: "100644",
+			type: "blob",
+			sha: blobResp.sha
+		}, {
+			path: `public/media/${filename}`,
+			mode: "100644",
+			type: "blob",
+			sha: blobResp.sha
+		});
+		urlMap.set(rawUrl, publicPath);
+		return publicPath;
+	};
+	let uploadedCount = 0;
+	const countBefore = () => urlMap.size;
+	nextPortfolio.hero.avatarUrl = await stageMediaUrlIfLocal(nextPortfolio.hero.avatarUrl, "hero-avatar");
+	if (nextPortfolio.hero.hoverAvatarUrl) nextPortfolio.hero.hoverAvatarUrl = await stageMediaUrlIfLocal(nextPortfolio.hero.hoverAvatarUrl, "hero-alterego");
+	nextPortfolio.about.profileImageUrl = await stageMediaUrlIfLocal(nextPortfolio.about.profileImageUrl, "about-profile");
+	for (const project of nextPortfolio.projects) {
+		project.coverImage = await stageMediaUrlIfLocal(project.coverImage, project.title);
+		for (const img of project.images) img.url = await stageMediaUrlIfLocal(img.url, project.title);
+	}
+	uploadedCount = countBefore();
+	onStatus?.("Menyimpan daftar karya & profil ke GitHub...");
+	const jsonText = JSON.stringify(nextPortfolio, null, 2);
+	const jsonBlob = await githubRequest(`${baseApi}/git/blobs`, cleanToken, {
+		method: "POST",
+		body: JSON.stringify({
+			content: encodeUtf8Base64(jsonText),
+			encoding: "base64"
+		})
+	});
+	treeEntries.push({
+		path: "docs/portfolio-data.json",
+		mode: "100644",
+		type: "blob",
+		sha: jsonBlob.sha
+	}, {
+		path: "public/portfolio-data.json",
+		mode: "100644",
+		type: "blob",
+		sha: jsonBlob.sha
+	});
+	onStatus?.("Membuat commit publikasi...");
+	const newTree = await githubRequest(`${baseApi}/git/trees`, cleanToken, {
+		method: "POST",
+		body: JSON.stringify({
+			base_tree: baseTreeSha,
+			tree: treeEntries
+		})
+	});
+	const newCommit = await githubRequest(`${baseApi}/git/commits`, cleanToken, {
+		method: "POST",
+		body: JSON.stringify({
+			message: `Update portofolio (${nextPortfolio.projects.length} karya, ${uploadedCount} foto baru)`,
+			tree: newTree.sha,
+			parents: [latestCommitSha]
+		})
+	});
+	await githubRequest(`${baseApi}/git/refs/heads/${encodeURIComponent(cleanBranch)}`, cleanToken, {
+		method: "PATCH",
+		body: JSON.stringify({
+			sha: newCommit.sha,
+			force: false
+		})
+	});
+	onStatus?.("Publikasi selesai!");
+	return {
+		commitUrl: newCommit.html_url,
+		publishedPortfolio: nextPortfolio,
+		uploadedCount
+	};
+}
+function downloadPortfolioJson(portfolio) {
+	const blob = new Blob([JSON.stringify(portfolio, null, 2)], { type: "application/json" });
+	const url = URL.createObjectURL(blob);
+	const a = document.createElement("a");
+	a.href = url;
+	a.download = "portfolio-data.json";
+	document.body.appendChild(a);
+	a.click();
+	document.body.removeChild(a);
+	URL.revokeObjectURL(url);
 }
 // src/components/SpiderAlterEgoArt.tsx
 function generateBolt(x1, y1, x2, y2, displace, depth, out) {
@@ -23677,6 +24014,14 @@ function AdminDashboard({ portfolio, authToken, onAuthTokenChange, onPortfolioUp
 	const [newHobbyText, setNewHobbyText] = (0, import_react.useState)("");
 	const [aboutUploadProgress, setAboutUploadProgress] = (0, import_react.useState)(null);
 	const [savingAbout, setSavingAbout] = (0, import_react.useState)(false);
+	const [ghOwner, setGhOwner] = (0, import_react.useState)("sispresa");
+	const [ghRepo, setGhRepo] = (0, import_react.useState)("Fortofolio");
+	const [ghBranch, setGhBranch] = (0, import_react.useState)("main");
+	const [ghToken, setGhToken] = (0, import_react.useState)("");
+	const [ghPublishing, setGhPublishing] = (0, import_react.useState)(false);
+	const [ghStatus, setGhStatus] = (0, import_react.useState)(null);
+	const [ghCommitUrl, setGhCommitUrl] = (0, import_react.useState)(null);
+	const [pendingGitHubSync, setPendingGitHubSync] = (0, import_react.useState)(() => hasPendingStaticChanges());
 	const multiFileInputRef = (0, import_react.useRef)(null);
 	const singleFileInputRef = (0, import_react.useRef)(null);
 	const replaceFileInputRef = (0, import_react.useRef)(null);
@@ -23756,10 +24101,38 @@ function AdminDashboard({ portfolio, authToken, onAuthTokenChange, onPortfolioUp
 	};
 	const refreshAll = async () => {
 		await onPortfolioUpdated();
+		setPendingGitHubSync(hasPendingStaticChanges());
 		if (authToken) {
 			const overview = await fetchAdminOverview(authToken);
 			setStats(overview.stats);
 			setMessages(overview.messages);
+		}
+	};
+	const handlePublishToGitHub = async (e) => {
+		e.preventDefault();
+		setGhPublishing(true);
+		setGhCommitUrl(null);
+		setGhStatus("Memulai publikasi...");
+		try {
+			const result = await publishPortfolioToGitHub({
+				owner: ghOwner,
+				repo: ghRepo,
+				branch: ghBranch,
+				token: ghToken,
+				portfolio,
+				onStatus: (msg) => setGhStatus(msg)
+			});
+			markStaticStoreSynced(result.publishedPortfolio);
+			setPendingGitHubSync(false);
+			setGhCommitUrl(result.commitUrl);
+			await onPortfolioUpdated();
+			showToast("success", `Berhasil dikirim ke GitHub (${result.uploadedCount} foto baru)! Tunggu ~1 menit agar tampil di semua perangkat.`);
+		} catch (err) {
+			const message = err instanceof Error ? err.message : "Gagal mempublikasikan ke GitHub.";
+			setGhStatus(null);
+			showToast("error", message);
+		} finally {
+			setGhPublishing(false);
 		}
 	};
 	const handleProjectFilesUpload = async (fileList) => {
@@ -24224,6 +24597,11 @@ function AdminDashboard({ portfolio, authToken, onAuthTokenChange, onPortfolioUp
 								id: "messages",
 								label: `Pesan Masuk (${messages.length})`,
 								icon: Mail
+							},
+							{
+								id: "github",
+								label: pendingGitHubSync ? "Publikasi GitHub •" : "Publikasi GitHub",
+								icon: CloudUpload
 							}
 						].map((tab) => {
 							const Icon = tab.icon;
@@ -24235,6 +24613,15 @@ function AdminDashboard({ portfolio, authToken, onAuthTokenChange, onPortfolioUp
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Icon, { className: "h-4 w-4" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: tab.label })]
 							}, tab.id);
 						})
+					}),
+					pendingGitHubSync && activeTab !== "github" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-400/30 bg-amber-500/10 px-4 py-3 text-xs sm:text-sm text-amber-200",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Ada perubahan atau foto baru yang baru tersimpan di perangkat ini. Publikasikan ke GitHub agar langsung terlihat orang lain." }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+							type: "button",
+							onClick: () => setActiveTab("github"),
+							className: "inline-flex items-center gap-1.5 rounded-lg bg-amber-400 px-3.5 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-amber-300 shrink-0",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CloudUpload, { className: "h-3.5 w-3.5" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Publikasi Sekarang" })]
+						})]
 					}),
 					activeTab === "projects" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "grid grid-cols-1 lg:grid-cols-12 gap-8 items-start",
@@ -25530,6 +25917,175 @@ function AdminDashboard({ portfolio, authToken, onAuthTokenChange, onPortfolioUp
 								]
 							}, msg.id))
 						})]
+					}),
+					activeTab === "github" && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+						className: "grid grid-cols-1 lg:grid-cols-12 gap-8 items-start",
+						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("form", {
+							onSubmit: handlePublishToGitHub,
+							className: "lg:col-span-7 rounded-2xl border border-white/[0.08] bg-[#0b0d12] p-6 space-y-5",
+							children: [
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "space-y-1.5 pb-4 border-b border-white/[0.08]",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h2", {
+										className: "text-lg font-semibold text-white",
+										children: "Simpan & Publikasikan Langsung ke GitHub"
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+										className: "text-xs sm:text-sm text-zinc-400",
+										children: "Foto baru dan perubahan profil akan langsung diunggah ke repositori GitHub Anda (tanpa database) agar langsung terlihat oleh semua orang di perangkat apa pun."
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "grid grid-cols-1 sm:grid-cols-3 gap-4",
+									children: [
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
+											className: "block text-xs font-medium text-zinc-300 mb-1.5",
+											children: "Username GitHub"
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+											type: "text",
+											required: true,
+											value: ghOwner,
+											onChange: (e) => setGhOwner(e.target.value),
+											placeholder: "sispresa",
+											className: "w-full rounded-xl border border-white/[0.1] bg-[#050507] px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+										})] }),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
+											className: "block text-xs font-medium text-zinc-300 mb-1.5",
+											children: "Nama Repositori"
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+											type: "text",
+											required: true,
+											value: ghRepo,
+											onChange: (e) => setGhRepo(e.target.value),
+											placeholder: "Fortofolio",
+											className: "w-full rounded-xl border border-white/[0.1] bg-[#050507] px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+										})] }),
+										/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
+											className: "block text-xs font-medium text-zinc-300 mb-1.5",
+											children: "Branch"
+										}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+											type: "text",
+											required: true,
+											value: ghBranch,
+											onChange: (e) => setGhBranch(e.target.value),
+											placeholder: "main",
+											className: "w-full rounded-xl border border-white/[0.1] bg-[#050507] px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+										})] })
+									]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("label", {
+										className: "block text-xs font-medium text-zinc-300 mb-1.5",
+										children: "Token Akses GitHub (Fine-grained PAT)"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("input", {
+										type: "password",
+										required: true,
+										value: ghToken,
+										onChange: (e) => setGhToken(e.target.value),
+										placeholder: "github_pat_...",
+										autoComplete: "off",
+										className: "w-full rounded-xl border border-white/[0.1] bg-[#050507] px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+									}),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
+										className: "mt-1.5 text-[11px] text-zinc-500",
+										children: "Token hanya dipakai langsung untuk mengirim ke GitHub dan tidak pernah disimpan di kode atau browser."
+									})
+								] }),
+								ghStatus && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
+									className: "rounded-xl border border-blue-500/30 bg-blue-500/10 px-4 py-3 text-xs sm:text-sm text-blue-200",
+									children: ghStatus
+								}),
+								ghCommitUrl && /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-xs sm:text-sm text-emerald-200",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Berhasil disimpan ke GitHub! Halaman web akan terbarui dalam ±1 menit." }), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("a", {
+										href: ghCommitUrl,
+										target: "_blank",
+										rel: "noopener noreferrer",
+										className: "inline-flex items-center gap-1 font-semibold underline",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Lihat Commit" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ExternalLink, { className: "h-3.5 w-3.5" })]
+									})]
+								}),
+								/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+									className: "flex flex-wrap items-center gap-3 pt-2",
+									children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+										type: "submit",
+										disabled: ghPublishing,
+										className: "inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white hover:bg-blue-500 disabled:opacity-60",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(CloudUpload, { className: "h-4 w-4" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: ghPublishing ? "Mengirim ke GitHub..." : "Simpan & Publikasikan ke GitHub" })]
+									}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
+										type: "button",
+										onClick: () => downloadPortfolioJson(portfolio),
+										className: "inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3 text-xs sm:text-sm font-medium text-zinc-200 hover:bg-white/[0.08]",
+										children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Download, { className: "h-4 w-4" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: "Unduh portfolio-data.json" })]
+									})]
+								})
+							]
+						}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
+							className: "lg:col-span-5 rounded-2xl border border-white/[0.08] bg-[#0b0d12] p-6 space-y-4",
+							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
+								className: "text-base font-semibold text-white",
+								children: "Cara Membuat Token GitHub (1 Menit)"
+							}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("ol", {
+								className: "list-decimal list-inside space-y-2.5 text-xs sm:text-sm text-zinc-300 leading-relaxed",
+								children: [
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+										"Buka halaman",
+										" ",
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "font-medium text-blue-400",
+											children: "github.com → Settings → Developer settings → Personal access tokens → Fine-grained tokens"
+										}),
+										"."
+									] }),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+										"Klik ",
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "font-medium text-white",
+											children: "Generate new token"
+										}),
+										", lalu pilih repositori",
+										" ",
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "font-medium text-white",
+											children: ghRepo || "Fortofolio"
+										}),
+										" pada bagian",
+										" ",
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "font-medium text-white",
+											children: "Repository access"
+										}),
+										"."
+									] }),
+									/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("li", { children: [
+										"Buka ",
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "font-medium text-white",
+											children: "Repository permissions"
+										}),
+										", ubah",
+										" ",
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "font-medium text-blue-300",
+											children: "Contents"
+										}),
+										" menjadi",
+										" ",
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "font-medium text-blue-300",
+											children: "Read and write"
+										}),
+										", lalu klik",
+										" ",
+										/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
+											className: "font-medium text-white",
+											children: "Generate token"
+										}),
+										" dan tempelkan ke kolom di samping."
+									] })
+								]
+							})]
+						})]
 					})
 				]
 			})
@@ -26154,13 +26710,28 @@ function CustomCursor() {
 	});
 }
 // src/components/Footer.tsx
-function Footer({ brandName, onNavigateSection, onOpenAdmin }) {
+function Footer({ brandName, onNavigateSection, onSecretAdminTrigger }) {
+	const tapCountRef = (0, import_react.useRef)(0);
+	const tapTimerRef = (0, import_react.useRef)(null);
+	const handleCopyrightTap = () => {
+		tapCountRef.current += 1;
+		if (tapTimerRef.current) clearTimeout(tapTimerRef.current);
+		if (tapCountRef.current >= 5) {
+			tapCountRef.current = 0;
+			onSecretAdminTrigger();
+			return;
+		}
+		tapTimerRef.current = setTimeout(() => {
+			tapCountRef.current = 0;
+		}, 1500);
+	};
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)("footer", {
 		className: "border-t border-violet-300/10 bg-[#0b0916] py-10",
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 			className: "mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-6 px-6 text-sm text-zinc-400",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
-				className: "font-medium text-zinc-300",
+				onClick: handleCopyrightTap,
+				className: "font-medium text-zinc-300 select-none",
 				children: [
 					"© ",
 					(/* @__PURE__ */ new Date()).getFullYear(),
@@ -26194,12 +26765,6 @@ function Footer({ brandName, onNavigateSection, onOpenAdmin }) {
 						onClick: () => onNavigateSection("contact"),
 						className: "hover:text-white transition-colors",
 						children: "Contact"
-					}),
-					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-						type: "button",
-						onClick: onOpenAdmin,
-						className: "text-blue-400 hover:text-blue-300 transition-colors",
-						children: "Admin"
 					})
 				]
 			})]
@@ -26881,7 +27446,7 @@ var NAV_ITEMS = [
 		label: "Contact"
 	}
 ];
-function Navbar({ brandName, activeSection, onOpenAdmin, onNavigateSection }) {
+function Navbar({ brandName, activeSection, onNavigateSection }) {
 	const [scrolled, setScrolled] = (0, import_react.useState)(false);
 	const [mobileOpen, setMobileOpen] = (0, import_react.useState)(false);
 	(0, import_react.useEffect)(() => {
@@ -26927,21 +27492,13 @@ function Navbar({ brandName, activeSection, onOpenAdmin, onNavigateSection }) {
 						}, item.id);
 					})
 				}),
-				/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-					className: "flex items-center gap-3 shrink-0",
-					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-						type: "button",
-						onClick: onOpenAdmin,
-						className: `hidden md:inline-flex items-center justify-center rounded-lg border px-4 py-2 text-xs font-medium whitespace-nowrap shrink-0 transition-all duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${isLightBackdrop ? "border-slate-300 bg-slate-900 text-white hover:bg-blue-600 hover:border-blue-600" : "border-white/15 bg-white/[0.05] text-white hover:border-blue-500/60 hover:bg-blue-600/20"}`,
-						children: "Dashboard Admin"
-					}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-						type: "button",
-						"aria-label": mobileOpen ? "Tutup menu" : "Buka menu",
-						"aria-expanded": mobileOpen,
-						onClick: () => setMobileOpen((prev) => !prev),
-						className: `inline-flex md:hidden h-11 w-11 items-center justify-center rounded-lg border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${isLightBackdrop ? "border-slate-200 bg-slate-100 text-slate-800 hover:bg-slate-200" : "border-white/10 bg-white/[0.04] text-zinc-200 hover:bg-white/[0.08]"}`,
-						children: mobileOpen ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(X, { className: "h-5 w-5" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Menu, { className: "h-5 w-5" })
-					})]
+				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
+					type: "button",
+					"aria-label": mobileOpen ? "Tutup menu" : "Buka menu",
+					"aria-expanded": mobileOpen,
+					onClick: () => setMobileOpen((prev) => !prev),
+					className: `inline-flex md:hidden h-11 w-11 items-center justify-center rounded-lg border transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 ${isLightBackdrop ? "border-slate-200 bg-slate-100 text-slate-800 hover:bg-slate-200" : "border-white/10 bg-white/[0.04] text-zinc-200 hover:bg-white/[0.08]"}`,
+					children: mobileOpen ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(X, { className: "h-5 w-5" }) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)(Menu, { className: "h-5 w-5" })
 				})
 			]
 		}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)(AnimatePresence, { children: mobileOpen && /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
@@ -26967,9 +27524,9 @@ function Navbar({ brandName, activeSection, onOpenAdmin, onNavigateSection }) {
 				]
 			},
 			className: `md:hidden border-b backdrop-blur-2xl px-6 py-5 ${isLightBackdrop ? "border-slate-200 bg-white/95" : "border-white/[0.08] bg-[#080b14]/95"}`,
-			children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("nav", {
+			children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("nav", {
 				className: "flex flex-col gap-2",
-				children: [NAV_ITEMS.map((item, idx) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.button, {
+				children: NAV_ITEMS.map((item, idx) => /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.button, {
 					type: "button",
 					initial: {
 						opacity: 0,
@@ -26983,25 +27540,14 @@ function Navbar({ brandName, activeSection, onOpenAdmin, onNavigateSection }) {
 					onClick: () => handleLinkClick(item.id),
 					className: `flex items-center justify-between rounded-lg px-4 py-3 text-left text-base font-medium transition-colors ${isLightBackdrop ? activeSection === item.id ? "bg-blue-50 text-blue-700" : "text-slate-700 hover:bg-slate-100 hover:text-slate-900" : activeSection === item.id ? "bg-blue-600/15 text-white" : "text-zinc-300 hover:bg-white/[0.05] hover:text-white"}`,
 					children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: item.label }), activeSection === item.id && /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { className: "h-1.5 w-1.5 rounded-full bg-blue-500" })]
-				}, item.id)), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: `mt-3 pt-3 border-t ${isLightBackdrop ? "border-slate-200" : "border-white/[0.08]"}`,
-					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("button", {
-						type: "button",
-						onClick: () => {
-							setMobileOpen(false);
-							onOpenAdmin();
-						},
-						className: "w-full rounded-lg bg-blue-600 px-4 py-3 text-sm font-medium text-white transition-colors hover:bg-blue-500",
-						children: "Dashboard Admin"
-					})
-				})]
+				}, item.id))
 			})
 		}) })]
 	});
 }
 // src/components/PortfolioSection.tsx
 var PAGE_SIZE = 6;
-function ProjectCard({ project, index, featured, onSelect }) {
+function ProjectCard({ project, index, onSelect }) {
 	const [imgError, setImgError] = (0, import_react.useState)(false);
 	(0, import_react.useEffect)(() => {
 		setImgError(false);
@@ -27009,10 +27555,9 @@ function ProjectCard({ project, index, featured, onSelect }) {
 	const year = project.date ? project.date.slice(0, 4) : "";
 	const photoCount = project.images.length;
 	return /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.article, {
-		layout: true,
 		initial: {
 			opacity: 0,
-			y: 28
+			y: 24
 		},
 		whileInView: {
 			opacity: 1,
@@ -27020,11 +27565,11 @@ function ProjectCard({ project, index, featured, onSelect }) {
 		},
 		viewport: {
 			once: true,
-			amount: .12
+			amount: .1
 		},
 		transition: {
-			duration: .5,
-			delay: Math.min(index % 6 * .06, .3),
+			duration: .45,
+			delay: Math.min(index % 6 * .05, .25),
 			ease: [
 				.16,
 				1,
@@ -27032,24 +27577,24 @@ function ProjectCard({ project, index, featured, onSelect }) {
 				1
 			]
 		},
-		className: featured ? "md:col-span-2" : "md:col-span-1",
+		className: "break-inside-avoid mb-6 inline-block w-full",
 		children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("button", {
 			type: "button",
 			"data-cursor": "view",
 			onClick: () => onSelect(project),
 			className: "group relative flex w-full flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white text-left shadow-[0_10px_30px_rgba(15,23,42,0.05)] transition-all duration-200 hover:border-blue-500/60 hover:shadow-[0_18px_40px_rgba(37,99,235,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600",
 			children: [/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-				className: `relative w-full overflow-hidden bg-slate-100 ${featured ? "aspect-[16/10]" : "aspect-[4/3]"}`,
+				className: "relative w-full overflow-hidden bg-slate-100",
 				children: [
-					!imgError && project.coverImage ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.img, {
+					!imgError && project.coverImage ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 						src: project.coverImage,
 						alt: project.title,
 						loading: "lazy",
 						referrerPolicy: "no-referrer",
 						onError: () => setImgError(true),
-						className: "h-full w-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
+						className: "block w-full h-auto transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
 					}) : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
-						className: "flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-slate-100 via-blue-50 to-slate-200 p-6 text-center",
+						className: "flex aspect-[4/3] w-full flex-col items-center justify-center bg-gradient-to-br from-slate-100 via-blue-50 to-slate-200 p-6 text-center",
 						children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
 							className: "font-display text-2xl font-semibold text-blue-600/80",
 							children: project.title.slice(0, 2).toUpperCase()
@@ -27060,15 +27605,15 @@ function ProjectCard({ project, index, featured, onSelect }) {
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 						"aria-hidden": "true",
-						className: "pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/35 via-transparent to-transparent opacity-60 transition-opacity duration-200 group-hover:opacity-80"
+						className: "pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/30 via-transparent to-transparent opacity-55 transition-opacity duration-200 group-hover:opacity-75"
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-						className: "absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-slate-950/65 text-white backdrop-blur-md opacity-0 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0",
+						className: "absolute top-3.5 right-3.5 flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-slate-950/65 text-white backdrop-blur-md opacity-0 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0",
 						children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ArrowUpRight, { className: "h-4 w-4" })
 					})
 				]
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-				className: "flex flex-1 flex-col justify-between p-5 sm:p-6",
+				className: "flex flex-1 flex-col justify-between p-5",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
 					/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", {
 						className: "flex flex-wrap items-center gap-2 text-xs text-slate-500",
@@ -27094,11 +27639,11 @@ function ProjectCard({ project, index, featured, onSelect }) {
 						]
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h3", {
-						className: "mt-2 text-lg sm:text-xl font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-blue-700",
+						className: "mt-2 text-base sm:text-lg font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-blue-700",
 						children: project.title
 					}),
 					/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
-						className: "mt-2 line-clamp-2 text-sm leading-relaxed text-slate-600",
+						className: "mt-1.5 line-clamp-2 text-sm leading-relaxed text-slate-600",
 						children: project.description
 					})
 				] })
@@ -27163,7 +27708,7 @@ function PortfolioSection({ projects, categories, onSelectProject }) {
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 								className: "text-sm text-slate-600",
-								children: "Ketuk karya untuk melihat detail foto dalam layar penuh."
+								children: "Ketuk karya untuk melihat detail foto dalam ukuran penuh."
 							})
 						]
 					}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("p", {
@@ -27237,11 +27782,10 @@ function PortfolioSection({ projects, categories, onSelectProject }) {
 						})
 					]
 				}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: "mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+					className: "mt-10 columns-1 sm:columns-2 lg:columns-3 gap-6",
 					children: visibleProjects.map((project, idx) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ProjectCard, {
 						project,
 						index: idx,
-						featured: idx === 0 && activeCategory === "Semua" && !searchQuery,
 						onSelect: onSelectProject
 					}, project.id))
 				}),
@@ -27263,7 +27807,7 @@ function PortfolioSection({ projects, categories, onSelectProject }) {
 	});
 }
 // src/components/WelcomeSplash.tsx
-function buildLightning(x1, y1, x2, y2, displace, depth, out, width = 2.2) {
+function buildLightning(x1, y1, x2, y2, displace, depth, out, width = 2.2, hue = "blue") {
 	if (depth === 0) {
 		out.push({
 			x1,
@@ -27271,18 +27815,19 @@ function buildLightning(x1, y1, x2, y2, displace, depth, out, width = 2.2) {
 			x2,
 			y2,
 			width,
-			alpha: .95
+			alpha: .96,
+			hue
 		});
 		return;
 	}
 	const midX = (x1 + x2) / 2 + (Math.random() - .5) * displace;
 	const midY = (y1 + y2) / 2 + (Math.random() - .5) * displace;
-	buildLightning(x1, y1, midX, midY, displace * .55, depth - 1, out, width);
-	buildLightning(midX, midY, x2, y2, displace * .55, depth - 1, out, width);
+	buildLightning(x1, y1, midX, midY, displace * .55, depth - 1, out, width, hue);
+	buildLightning(midX, midY, x2, y2, displace * .55, depth - 1, out, width, hue);
 	if (depth >= 2 && Math.random() > .42) {
 		const angle = Math.atan2(y2 - y1, x2 - x1) + (Math.random() - .5) * 1.4;
 		const len = 36 + Math.random() * 68;
-		buildLightning(midX, midY, midX + Math.cos(angle) * len, midY + Math.sin(angle) * len, displace * .38, depth - 2, out, width * .55);
+		buildLightning(midX, midY, midX + Math.cos(angle) * len, midY + Math.sin(angle) * len, displace * .38, depth - 2, out, width * .55, hue);
 	}
 }
 function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Developer", avatarUrl, welcomeMessage = "Selamat Datang", onEnter }) {
@@ -27298,8 +27843,8 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 	}, [avatarUrl]);
 	(0, import_react.useEffect)(() => {
 		const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-		const stageSwitchDelay = reducedMotion ? 900 : 1850;
-		const totalDuration = reducedMotion ? 1900 : 3900;
+		const stageSwitchDelay = reducedMotion ? 900 : 1900;
+		const totalDuration = reducedMotion ? 1900 : 3950;
 		const stageTimer = setTimeout(() => {
 			setStage("identity");
 		}, stageSwitchDelay);
@@ -27325,6 +27870,24 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 		const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 		let width = 0;
 		let height = 0;
+		const ambientOrbs = [];
+		const initOrbs = () => {
+			ambientOrbs.length = 0;
+			const palette = [
+				"56, 189, 248",
+				"96, 165, 250",
+				"167, 139, 250"
+			];
+			for (let i = 0; i < 42; i++) ambientOrbs.push({
+				x: Math.random() * width,
+				y: Math.random() * height,
+				vx: (Math.random() - .5) * .45,
+				vy: -.25 - Math.random() * .65,
+				r: 1 + Math.random() * 2.4,
+				alpha: .2 + Math.random() * .55,
+				color: palette[i % palette.length]
+			});
+		};
 		const resize = () => {
 			const dpr = Math.min(window.devicePixelRatio || 1, 2);
 			width = window.innerWidth;
@@ -27334,28 +27897,30 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 			canvas.style.width = `${width}px`;
 			canvas.style.height = `${height}px`;
 			ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+			initOrbs();
 		};
 		resize();
 		window.addEventListener("resize", resize);
 		let animId = 0;
 		let frame = 0;
-		let flashAlpha = .22;
+		let flashAlpha = .24;
 		let activeBolts = [];
 		let nextStrikeFrame = 0;
 		let lastStage = "welcome";
 		const sparks = [];
-		const spawnSparks = (cx, cy, count) => {
+		const spawnSparks = (cx, cy, count, color) => {
 			for (let i = 0; i < count; i++) {
 				const angle = Math.random() * Math.PI * 2;
-				const speed = 1.2 + Math.random() * 4.5;
+				const speed = 1.4 + Math.random() * 4.8;
 				sparks.push({
 					x: cx,
 					y: cy,
 					vx: Math.cos(angle) * speed,
 					vy: Math.sin(angle) * speed,
 					life: 0,
-					maxLife: 20 + Math.random() * 24,
-					size: 1 + Math.random() * 1.8
+					maxLife: 22 + Math.random() * 26,
+					size: 1.1 + Math.random() * 2,
+					color
 				});
 			}
 		};
@@ -27363,30 +27928,62 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 			activeBolts = [];
 			const cx = width * .5;
 			const cy = currentStage === "welcome" ? height * .48 : height * .42;
+			const hues = [
+				"cyan",
+				"blue",
+				"violet"
+			];
 			if (currentStage === "welcome") {
-				const strikes = 2 + Math.floor(Math.random() * 2);
+				const strikes = 3;
 				for (let i = 0; i < strikes; i++) {
-					const sx = i % 2 === 0 ? width * (.05 + Math.random() * .25) : width * (.7 + Math.random() * .25);
+					const sx = i % 2 === 0 ? width * (.04 + Math.random() * .28) : width * (.68 + Math.random() * .28);
 					const sy = Math.random() * height * .14;
-					const ex = cx + (Math.random() - .5) * Math.min(width * .48, 360);
+					const ex = cx + (Math.random() - .5) * Math.min(width * .52, 380);
 					const ey = cy + (Math.random() - .5) * 140;
-					buildLightning(sx, sy, ex, ey, Math.min(width, height) * .14, 4, activeBolts, 2.2);
-					spawnSparks(ex, ey, 7);
+					const hue = hues[i % hues.length];
+					buildLightning(sx, sy, ex, ey, Math.min(width, height) * .14, 4, activeBolts, 2.3, hue);
+					spawnSparks(ex, ey, 8, hue === "violet" ? "216, 180, 254" : "165, 243, 252");
 				}
 				flashAlpha = .22;
 			} else {
-				const ringRadius = Math.min(width, height) < 640 ? 92 : 120;
-				const arcs = 3;
-				for (let i = 0; i < arcs; i++) {
+				const ringRadius = Math.min(width, height) < 640 ? 94 : 122;
+				for (let i = 0; i < 3; i++) {
 					const a1 = Math.random() * Math.PI * 2;
 					const a2 = a1 + (.65 + Math.random() * .8) * (Math.random() > .5 ? 1 : -1);
 					const sx = cx + Math.cos(a1) * ringRadius;
 					const sy = cy + Math.sin(a1) * ringRadius;
-					buildLightning(sx, sy, cx + Math.cos(a2) * (ringRadius + 38 + Math.random() * 55), cy + Math.sin(a2) * (ringRadius + 38 + Math.random() * 55), 36, 3, activeBolts, 1.8);
-					spawnSparks(sx, sy, 4);
+					const ex = cx + Math.cos(a2) * (ringRadius + 40 + Math.random() * 58);
+					const ey = cy + Math.sin(a2) * (ringRadius + 40 + Math.random() * 58);
+					const hue = hues[i % hues.length];
+					buildLightning(sx, sy, ex, ey, 36, 3, activeBolts, 1.9, hue);
+					spawnSparks(sx, sy, 5, "186, 230, 253");
 				}
-				flashAlpha = .14;
+				flashAlpha = .15;
 			}
+		};
+		const drawPerspectiveGrid = (t) => {
+			const horizonY = height * .56;
+			const cx = width * .5;
+			ctx.save();
+			ctx.strokeStyle = "rgba(56, 189, 248, 0.11)";
+			ctx.lineWidth = 1;
+			for (let i = -8; i <= 8; i++) {
+				ctx.beginPath();
+				ctx.moveTo(cx + i * 24, horizonY);
+				ctx.lineTo(cx + i * Math.max(width * .14, 130), height);
+				ctx.stroke();
+			}
+			const offset = t * .7 % 32;
+			for (let row = 0; row < 10; row++) {
+				const progress = (row * 32 + offset) / 320;
+				const y = horizonY + Math.pow(progress, 1.65) * (height - horizonY);
+				ctx.strokeStyle = `rgba(96, 165, 250, ${.04 + progress * .14})`;
+				ctx.beginPath();
+				ctx.moveTo(0, y);
+				ctx.lineTo(width, y);
+				ctx.stroke();
+			}
+			ctx.restore();
 		};
 		const render = () => {
 			frame += 1;
@@ -27402,16 +27999,45 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 				nextStrikeFrame = frame + (currentStage === "welcome" ? 12 + Math.floor(Math.random() * 12) : 10 + Math.floor(Math.random() * 10));
 			}
 			ctx.clearRect(0, 0, width, height);
+			drawPerspectiveGrid(frame);
 			const cx = width * .5;
-			const cy = currentStage === "welcome" ? height * .5 : height * .43;
-			const glow = ctx.createRadialGradient(cx, cy, 10, cx, cy, Math.max(width, height) * .55);
-			glow.addColorStop(0, `rgba(37, 99, 235, ${.18 + flashAlpha * .55})`);
-			glow.addColorStop(.45, "rgba(15, 23, 42, 0.25)");
-			glow.addColorStop(1, "rgba(5, 5, 7, 0)");
+			const cy = currentStage === "welcome" ? height * .48 : height * .42;
+			ctx.save();
+			const baseR = Math.min(width, height) < 640 ? 110 : 155;
+			for (let rIdx = 0; rIdx < 3; rIdx++) {
+				const radius = baseR + rIdx * 48 + Math.sin(frame * .03 + rIdx) * 6;
+				ctx.strokeStyle = rIdx === 1 ? "rgba(139, 92, 246, 0.16)" : "rgba(56, 189, 248, 0.14)";
+				ctx.lineWidth = 1;
+				ctx.setLineDash(rIdx % 2 === 0 ? [8, 12] : []);
+				ctx.beginPath();
+				ctx.arc(cx, cy, radius, 0, Math.PI * 2);
+				ctx.stroke();
+			}
+			ctx.restore();
+			for (const orb of ambientOrbs) {
+				if (!reducedMotion) {
+					orb.x += orb.vx;
+					orb.y += orb.vy;
+					if (orb.y < -10) {
+						orb.y = height + 10;
+						orb.x = Math.random() * width;
+					}
+					if (orb.x < -10) orb.x = width + 10;
+					if (orb.x > width + 10) orb.x = -10;
+				}
+				ctx.fillStyle = `rgba(${orb.color}, ${orb.alpha})`;
+				ctx.beginPath();
+				ctx.arc(orb.x, orb.y, orb.r, 0, Math.PI * 2);
+				ctx.fill();
+			}
+			const glow = ctx.createRadialGradient(cx, cy, 12, cx, cy, Math.max(width, height) * .55);
+			glow.addColorStop(0, `rgba(56, 189, 248, ${.22 + flashAlpha * .45})`);
+			glow.addColorStop(.35, `rgba(124, 58, 237, ${.16 + flashAlpha * .25})`);
+			glow.addColorStop(1, "rgba(5, 8, 22, 0)");
 			ctx.fillStyle = glow;
 			ctx.fillRect(0, 0, width, height);
 			if (flashAlpha > .005) {
-				ctx.fillStyle = `rgba(147, 197, 253, ${flashAlpha * .35})`;
+				ctx.fillStyle = `rgba(186, 230, 253, ${flashAlpha * .3})`;
 				ctx.fillRect(0, 0, width, height);
 				flashAlpha *= .86;
 			}
@@ -27419,15 +28045,16 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 				ctx.save();
 				ctx.lineCap = "round";
 				for (const seg of activeBolts) {
-					ctx.strokeStyle = `rgba(59, 130, 246, ${seg.alpha * .65})`;
-					ctx.shadowColor = "rgba(96, 165, 250, 0.95)";
+					const outer = seg.hue === "cyan" ? `rgba(6, 182, 212, ${seg.alpha * .7})` : seg.hue === "violet" ? `rgba(139, 92, 246, ${seg.alpha * .7})` : `rgba(59, 130, 246, ${seg.alpha * .7})`;
+					ctx.strokeStyle = outer;
+					ctx.shadowColor = outer;
 					ctx.shadowBlur = 18;
 					ctx.lineWidth = seg.width * 2.5;
 					ctx.beginPath();
 					ctx.moveTo(seg.x1, seg.y1);
 					ctx.lineTo(seg.x2, seg.y2);
 					ctx.stroke();
-					ctx.strokeStyle = `rgba(239, 246, 255, ${seg.alpha})`;
+					ctx.strokeStyle = `rgba(240, 249, 255, ${seg.alpha})`;
 					ctx.shadowBlur = 6;
 					ctx.lineWidth = seg.width * .8;
 					ctx.beginPath();
@@ -27450,7 +28077,7 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 					continue;
 				}
 				const opacity = 1 - s.life / s.maxLife;
-				ctx.fillStyle = `rgba(191, 219, 254, ${opacity})`;
+				ctx.fillStyle = `rgba(${s.color}, ${opacity})`;
 				ctx.beginPath();
 				ctx.arc(s.x, s.y, s.size, 0, Math.PI * 2);
 				ctx.fill();
@@ -27478,8 +28105,66 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 				1
 			]
 		},
-		className: "fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden bg-[#050507] px-6 text-center",
+		className: "fixed inset-0 z-[100] flex flex-col items-center justify-center overflow-hidden bg-gradient-to-br from-[#060919] via-[#0c1638] to-[#190e36] px-6 text-center",
 		children: [
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
+				"aria-hidden": "true",
+				animate: {
+					x: [
+						0,
+						35,
+						-20,
+						0
+					],
+					y: [
+						0,
+						-25,
+						18,
+						0
+					],
+					scale: [
+						1,
+						1.1,
+						.95,
+						1
+					]
+				},
+				transition: {
+					duration: 9,
+					repeat: 1e400,
+					ease: "easeInOut"
+				},
+				className: "pointer-events-none absolute -top-24 -left-24 h-[380px] w-[380px] rounded-full bg-cyan-500/20 blur-[120px]"
+			}),
+			/* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
+				"aria-hidden": "true",
+				animate: {
+					x: [
+						0,
+						-30,
+						25,
+						0
+					],
+					y: [
+						0,
+						28,
+						-18,
+						0
+					],
+					scale: [
+						1,
+						.94,
+						1.12,
+						1
+					]
+				},
+				transition: {
+					duration: 11,
+					repeat: 1e400,
+					ease: "easeInOut"
+				},
+				className: "pointer-events-none absolute -bottom-24 -right-24 h-[420px] w-[420px] rounded-full bg-violet-600/25 blur-[130px]"
+			}),
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("canvas", {
 				ref: canvasRef,
 				"aria-hidden": "true",
@@ -27524,8 +28209,8 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 									y: 0
 								},
 								transition: { duration: .35 },
-								className: "inline-flex items-center gap-1.5 text-xs font-medium tracking-[0.22em] text-blue-400 uppercase",
-								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Zap, { className: "h-3.5 w-3.5 text-blue-400" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: welcomeMessage })]
+								className: "inline-flex items-center gap-1.5 text-xs font-medium tracking-[0.22em] text-cyan-300 uppercase",
+								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Zap, { className: "h-3.5 w-3.5 text-cyan-300" }), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", { children: welcomeMessage })]
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.h1, {
 								initial: {
@@ -27546,7 +28231,7 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 										1
 									]
 								},
-								className: "text-balance text-3xl sm:text-5xl font-semibold tracking-tight text-white drop-shadow-[0_0_24px_rgba(59,130,246,0.45)]",
+								className: "text-balance text-3xl sm:text-5xl font-semibold tracking-tight text-white drop-shadow-[0_0_28px_rgba(56,189,248,0.55)]",
 								children: "Welcome to My Portfolio"
 							}),
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
@@ -27568,7 +28253,7 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 										1
 									]
 								},
-								className: "mx-auto h-[2px] w-32 bg-gradient-to-r from-transparent via-blue-400 to-transparent"
+								className: "mx-auto h-[2px] w-36 bg-gradient-to-r from-cyan-400 via-blue-400 to-violet-400"
 							})
 						]
 					}, "stage-welcome") : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.div, {
@@ -27615,9 +28300,9 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 							className: "relative",
 							children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 								"aria-hidden": "true",
-								className: "absolute -inset-2 rounded-full bg-blue-500/25 blur-xl animate-pulse"
+								className: "absolute -inset-3 rounded-full bg-gradient-to-tr from-cyan-400/40 via-blue-500/35 to-violet-500/40 blur-xl animate-pulse"
 							}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-								className: "relative h-28 w-28 sm:h-36 sm:w-36 overflow-hidden rounded-full border-2 border-blue-400/80 bg-[#0b0e18] shadow-[0_0_40px_rgba(59,130,246,0.45)]",
+								className: "relative h-28 w-28 sm:h-36 sm:w-36 overflow-hidden rounded-full border-2 border-cyan-300/80 bg-[#0b0e18] shadow-[0_0_45px_rgba(56,189,248,0.5)]",
 								children: avatarUrl && !imgFailed ? /* @__PURE__ */ (0, import_jsx_runtime.jsx)("img", {
 									src: avatarUrl,
 									alt: ownerName,
@@ -27627,7 +28312,7 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 								}) : /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 									className: "flex h-full w-full items-center justify-center bg-gradient-to-br from-blue-900/50 to-zinc-950",
 									children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("span", {
-										className: "text-3xl font-semibold text-blue-300",
+										className: "text-3xl font-semibold text-cyan-300",
 										children: ownerName.slice(0, 2).toUpperCase()
 									})
 								})
@@ -27662,7 +28347,7 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 									duration: .4,
 									delay: .22
 								},
-								className: "text-xs sm:text-sm font-medium text-blue-300/90",
+								className: "text-xs sm:text-sm font-medium text-cyan-200/90",
 								children: profession
 							})]
 						})]
@@ -27672,16 +28357,16 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 			/* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
 				className: "relative z-10 mt-10 flex flex-col items-center",
 				children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)("div", {
-					className: "h-[2px] w-44 overflow-hidden rounded-full bg-white/10",
+					className: "h-[2px] w-44 overflow-hidden rounded-full bg-white/15",
 					children: /* @__PURE__ */ (0, import_jsx_runtime.jsx)(motion.div, {
 						initial: { scaleX: 0 },
 						animate: { scaleX: 1 },
 						transition: {
-							duration: 3.7,
+							duration: 3.75,
 							ease: "linear"
 						},
 						style: { transformOrigin: "left" },
-						className: "h-full w-full bg-gradient-to-r from-blue-500 via-sky-300 to-blue-400"
+						className: "h-full w-full bg-gradient-to-r from-cyan-400 via-blue-400 to-violet-400"
 					})
 				})
 			})
@@ -27689,15 +28374,33 @@ function WelcomeSplash({ ownerName, profession = "Fotografi · Desain · Web Dev
 	});
 }
 // src/App.tsx
+function isAdminRouteRequested() {
+	if (typeof window === "undefined") return false;
+	const hash = window.location.hash.toLowerCase();
+	const params = new URLSearchParams(window.location.search);
+	return hash === "#admin" || params.get("admin") === "1";
+}
 function App() {
 	const [portfolio, setPortfolio] = (0, import_react.useState)(null);
 	const [loading, setLoading] = (0, import_react.useState)(true);
 	const [loadError, setLoadError] = (0, import_react.useState)(null);
-	const [showWelcome, setShowWelcome] = (0, import_react.useState)(true);
-	const [viewMode, setViewMode] = (0, import_react.useState)("public");
+	const [showWelcome, setShowWelcome] = (0, import_react.useState)(() => !isAdminRouteRequested());
+	const [viewMode, setViewMode] = (0, import_react.useState)(() => isAdminRouteRequested() ? "admin" : "public");
 	const [authToken, setAuthToken] = (0, import_react.useState)(null);
 	const [selectedProject, setSelectedProject] = (0, import_react.useState)(null);
 	const [activeSection, setActiveSection] = (0, import_react.useState)("home");
+	const openHiddenAdmin = (0, import_react.useCallback)(() => {
+		window.scrollTo({
+			top: 0,
+			behavior: "smooth"
+		});
+		setShowWelcome(false);
+		setViewMode("admin");
+	}, []);
+	const closeHiddenAdmin = (0, import_react.useCallback)(() => {
+		setViewMode("public");
+		if (window.location.hash.toLowerCase() === "#admin") window.history.replaceState(null, "", window.location.pathname + window.location.search);
+	}, []);
 	const loadPortfolioData = (0, import_react.useCallback)(async () => {
 		try {
 			const data = await fetchPortfolio();
@@ -27712,6 +28415,31 @@ function App() {
 	(0, import_react.useEffect)(() => {
 		loadPortfolioData();
 	}, [loadPortfolioData]);
+	(0, import_react.useEffect)(() => {
+		const onHashChange = () => {
+			if (isAdminRouteRequested()) openHiddenAdmin();
+		};
+		const onKeyDown = (e) => {
+			if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === "a") {
+				e.preventDefault();
+				setViewMode((prev) => {
+					if (prev === "admin") return "public";
+					setShowWelcome(false);
+					window.scrollTo({
+						top: 0,
+						behavior: "smooth"
+					});
+					return "admin";
+				});
+			}
+		};
+		window.addEventListener("hashchange", onHashChange);
+		window.addEventListener("keydown", onKeyDown);
+		return () => {
+			window.removeEventListener("hashchange", onHashChange);
+			window.removeEventListener("keydown", onKeyDown);
+		};
+	}, [openHiddenAdmin]);
 	(0, import_react.useEffect)(() => {
 		if (viewMode !== "public" || !portfolio) return;
 		const sectionIds = [
@@ -27828,7 +28556,7 @@ function App() {
 						authToken,
 						onAuthTokenChange: setAuthToken,
 						onPortfolioUpdated: loadPortfolioData,
-						onClose: () => setViewMode("public")
+						onClose: closeHiddenAdmin
 					})
 				}, "admin-view") : /* @__PURE__ */ (0, import_jsx_runtime.jsxs)(motion.div, {
 					initial: { opacity: 0 },
@@ -27840,14 +28568,7 @@ function App() {
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Navbar, {
 							brandName: portfolio.hero.brandName,
 							activeSection,
-							onNavigateSection: scrollToSection,
-							onOpenAdmin: () => {
-								window.scrollTo({
-									top: 0,
-									behavior: "smooth"
-								});
-								setViewMode("admin");
-							}
+							onNavigateSection: scrollToSection
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsxs)("main", { children: [
 							/* @__PURE__ */ (0, import_jsx_runtime.jsx)(HeroSection, {
@@ -27870,13 +28591,7 @@ function App() {
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(Footer, {
 							brandName: portfolio.hero.brandName,
 							onNavigateSection: scrollToSection,
-							onOpenAdmin: () => {
-								window.scrollTo({
-									top: 0,
-									behavior: "smooth"
-								});
-								setViewMode("admin");
-							}
+							onSecretAdminTrigger: openHiddenAdmin
 						}),
 						/* @__PURE__ */ (0, import_jsx_runtime.jsx)(LightboxModal, {
 							project: selectedProject,

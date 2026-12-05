@@ -12,7 +12,10 @@ import {
   ArrowLeft,
   ArrowUp,
   Check,
+  CloudUpload,
+  Download,
   Edit3,
+  ExternalLink,
   ImagePlus,
   LayoutGrid,
   Lock,
@@ -46,6 +49,8 @@ import {
   updateSocialProfile,
   uploadImagesWithProgress,
 } from '../lib/api';
+import { downloadPortfolioJson, publishPortfolioToGitHub } from '../lib/githubSync';
+import { hasPendingStaticChanges, markStaticStoreSynced } from '../lib/staticFallback';
 import type {
   AboutContent,
   AdminStats,
@@ -67,7 +72,7 @@ interface AdminDashboardProps {
   onClose: () => void;
 }
 
-type AdminTab = 'projects' | 'hero' | 'about' | 'messages';
+type AdminTab = 'projects' | 'hero' | 'about' | 'messages' | 'github';
 
 export function AdminDashboard({
   portfolio,
@@ -117,6 +122,16 @@ export function AdminDashboard({
   const [newHobbyText, setNewHobbyText] = useState('');
   const [aboutUploadProgress, setAboutUploadProgress] = useState<number | null>(null);
   const [savingAbout, setSavingAbout] = useState(false);
+
+  // GitHub Direct Publish State (Token stays in React memory only)
+  const [ghOwner, setGhOwner] = useState('sispresa');
+  const [ghRepo, setGhRepo] = useState('Fortofolio');
+  const [ghBranch, setGhBranch] = useState('main');
+  const [ghToken, setGhToken] = useState('');
+  const [ghPublishing, setGhPublishing] = useState(false);
+  const [ghStatus, setGhStatus] = useState<string | null>(null);
+  const [ghCommitUrl, setGhCommitUrl] = useState<string | null>(null);
+  const [pendingGitHubSync, setPendingGitHubSync] = useState(() => hasPendingStaticChanges());
 
   const multiFileInputRef = useRef<HTMLInputElement>(null);
   const singleFileInputRef = useRef<HTMLInputElement>(null);
@@ -206,10 +221,42 @@ export function AdminDashboard({
 
   const refreshAll = async () => {
     await onPortfolioUpdated();
+    setPendingGitHubSync(hasPendingStaticChanges());
     if (authToken) {
       const overview = await fetchAdminOverview(authToken);
       setStats(overview.stats);
       setMessages(overview.messages);
+    }
+  };
+
+  const handlePublishToGitHub = async (e: FormEvent) => {
+    e.preventDefault();
+    setGhPublishing(true);
+    setGhCommitUrl(null);
+    setGhStatus('Memulai publikasi...');
+    try {
+      const result = await publishPortfolioToGitHub({
+        owner: ghOwner,
+        repo: ghRepo,
+        branch: ghBranch,
+        token: ghToken,
+        portfolio,
+        onStatus: (msg) => setGhStatus(msg),
+      });
+      markStaticStoreSynced(result.publishedPortfolio);
+      setPendingGitHubSync(false);
+      setGhCommitUrl(result.commitUrl);
+      await onPortfolioUpdated();
+      showToast(
+        'success',
+        `Berhasil dikirim ke GitHub (${result.uploadedCount} foto baru)! Tunggu ~1 menit agar tampil di semua perangkat.`
+      );
+    } catch (err) {
+      const message = err instanceof Error ? err.message : 'Gagal mempublikasikan ke GitHub.';
+      setGhStatus(null);
+      showToast('error', message);
+    } finally {
+      setGhPublishing(false);
     }
   };
 
@@ -686,6 +733,11 @@ export function AdminDashboard({
               label: `Pesan Masuk (${messages.length})`,
               icon: Mail,
             },
+            {
+              id: 'github' as const,
+              label: pendingGitHubSync ? 'Publikasi GitHub •' : 'Publikasi GitHub',
+              icon: CloudUpload,
+            },
           ].map((tab) => {
             const Icon = tab.icon;
             const active = activeTab === tab.id;
@@ -706,6 +758,22 @@ export function AdminDashboard({
             );
           })}
         </div>
+
+        {pendingGitHubSync && activeTab !== 'github' && (
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-400/30 bg-amber-500/10 px-4 py-3 text-xs sm:text-sm text-amber-200">
+            <span>
+              Ada perubahan atau foto baru yang baru tersimpan di perangkat ini. Publikasikan ke GitHub agar langsung terlihat orang lain.
+            </span>
+            <button
+              type="button"
+              onClick={() => setActiveTab('github')}
+              className="inline-flex items-center gap-1.5 rounded-lg bg-amber-400 px-3.5 py-1.5 text-xs font-semibold text-zinc-950 hover:bg-amber-300 shrink-0"
+            >
+              <CloudUpload className="h-3.5 w-3.5" />
+              <span>Publikasi Sekarang</span>
+            </button>
+          </div>
+        )}
 
         {/* TAB 1: PROJECTS CRUD + MULTI-UPLOAD + REORDER */}
         {activeTab === 'projects' && (
@@ -2070,6 +2138,154 @@ export function AdminDashboard({
                 ))}
               </div>
             )}
+          </div>
+        )}
+
+        {/* TAB 5: DIRECT GITHUB SYNC & PUBLISH */}
+        {activeTab === 'github' && (
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+            <form
+              onSubmit={handlePublishToGitHub}
+              className="lg:col-span-7 rounded-2xl border border-white/[0.08] bg-[#0b0d12] p-6 space-y-5"
+            >
+              <div className="space-y-1.5 pb-4 border-b border-white/[0.08]">
+                <h2 className="text-lg font-semibold text-white">
+                  Simpan & Publikasikan Langsung ke GitHub
+                </h2>
+                <p className="text-xs sm:text-sm text-zinc-400">
+                  Foto baru dan perubahan profil akan langsung diunggah ke repositori GitHub Anda (tanpa database) agar langsung terlihat oleh semua orang di perangkat apa pun.
+                </p>
+              </div>
+
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div>
+                  <label className="block text-xs font-medium text-zinc-300 mb-1.5">
+                    Username GitHub
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    value={ghOwner}
+                    onChange={(e) => setGhOwner(e.target.value)}
+                    placeholder="sispresa"
+                    className="w-full rounded-xl border border-white/[0.1] bg-[#050507] px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-xs font-medium text-zinc-300 mb-1.5">
+                    Nama Repositori
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    value={ghRepo}
+                    onChange={(e) => setGhRepo(e.target.value)}
+                    placeholder="Fortofolio"
+                    className="w-full rounded-xl border border-white/[0.1] bg-[#050507] px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+                  />
+                </div>
+
+                <div>
+                  <label className="block text-xs font-medium text-zinc-300 mb-1.5">
+                    Branch
+                  </label>
+                  <input
+                    type="text"
+                    required
+                    value={ghBranch}
+                    onChange={(e) => setGhBranch(e.target.value)}
+                    placeholder="main"
+                    className="w-full rounded-xl border border-white/[0.1] bg-[#050507] px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+                  />
+                </div>
+              </div>
+
+              <div>
+                <label className="block text-xs font-medium text-zinc-300 mb-1.5">
+                  Token Akses GitHub (Fine-grained PAT)
+                </label>
+                <input
+                  type="password"
+                  required
+                  value={ghToken}
+                  onChange={(e) => setGhToken(e.target.value)}
+                  placeholder="github_pat_..."
+                  autoComplete="off"
+                  className="w-full rounded-xl border border-white/[0.1] bg-[#050507] px-3.5 py-2.5 text-sm text-white focus:border-blue-500 focus:outline-none"
+                />
+                <p className="mt-1.5 text-[11px] text-zinc-500">
+                  Token hanya dipakai langsung untuk mengirim ke GitHub dan tidak pernah disimpan di kode atau browser.
+                </p>
+              </div>
+
+              {ghStatus && (
+                <div className="rounded-xl border border-blue-500/30 bg-blue-500/10 px-4 py-3 text-xs sm:text-sm text-blue-200">
+                  {ghStatus}
+                </div>
+              )}
+
+              {ghCommitUrl && (
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-xs sm:text-sm text-emerald-200">
+                  <span>Berhasil disimpan ke GitHub! Halaman web akan terbarui dalam ±1 menit.</span>
+                  <a
+                    href={ghCommitUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-semibold underline"
+                  >
+                    <span>Lihat Commit</span>
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+              )}
+
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <button
+                  type="submit"
+                  disabled={ghPublishing}
+                  className="inline-flex items-center gap-2 rounded-xl bg-blue-600 px-6 py-3 text-sm font-semibold text-white hover:bg-blue-500 disabled:opacity-60"
+                >
+                  <CloudUpload className="h-4 w-4" />
+                  <span>{ghPublishing ? 'Mengirim ke GitHub...' : 'Simpan & Publikasikan ke GitHub'}</span>
+                </button>
+
+                <button
+                  type="button"
+                  onClick={() => downloadPortfolioJson(portfolio)}
+                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3 text-xs sm:text-sm font-medium text-zinc-200 hover:bg-white/[0.08]"
+                >
+                  <Download className="h-4 w-4" />
+                  <span>Unduh portfolio-data.json</span>
+                </button>
+              </div>
+            </form>
+
+            <div className="lg:col-span-5 rounded-2xl border border-white/[0.08] bg-[#0b0d12] p-6 space-y-4">
+              <h3 className="text-base font-semibold text-white">
+                Cara Membuat Token GitHub (1 Menit)
+              </h3>
+              <ol className="list-decimal list-inside space-y-2.5 text-xs sm:text-sm text-zinc-300 leading-relaxed">
+                <li>
+                  Buka halaman{' '}
+                  <span className="font-medium text-blue-400">
+                    github.com → Settings → Developer settings → Personal access tokens → Fine-grained tokens
+                  </span>
+                  .
+                </li>
+                <li>
+                  Klik <span className="font-medium text-white">Generate new token</span>, lalu pilih repositori{' '}
+                  <span className="font-medium text-white">{ghRepo || 'Fortofolio'}</span> pada bagian{' '}
+                  <span className="font-medium text-white">Repository access</span>.
+                </li>
+                <li>
+                  Buka <span className="font-medium text-white">Repository permissions</span>, ubah{' '}
+                  <span className="font-medium text-blue-300">Contents</span> menjadi{' '}
+                  <span className="font-medium text-blue-300">Read and write</span>, lalu klik{' '}
+                  <span className="font-medium text-white">Generate token</span> dan tempelkan ke kolom di samping.
+                </li>
+              </ol>
+            </div>
           </div>
         )}
       </main>

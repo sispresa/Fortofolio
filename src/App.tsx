@@ -13,16 +13,38 @@ import { WelcomeSplash } from './components/WelcomeSplash';
 import { fetchPortfolio } from './lib/api';
 import type { PortfolioProject, PortfolioPublicData } from './types/portfolio';
 
+function isAdminRouteRequested(): boolean {
+  if (typeof window === 'undefined') return false;
+  const hash = window.location.hash.toLowerCase();
+  const params = new URLSearchParams(window.location.search);
+  return hash === '#admin' || params.get('admin') === '1';
+}
+
 export default function App() {
   const [portfolio, setPortfolio] = useState<PortfolioPublicData | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
-  const [showWelcome, setShowWelcome] = useState(true);
+  const [showWelcome, setShowWelcome] = useState(() => !isAdminRouteRequested());
 
-  const [viewMode, setViewMode] = useState<'public' | 'admin'>('public');
+  const [viewMode, setViewMode] = useState<'public' | 'admin'>(() =>
+    isAdminRouteRequested() ? 'admin' : 'public'
+  );
   const [authToken, setAuthToken] = useState<string | null>(null);
   const [selectedProject, setSelectedProject] = useState<PortfolioProject | null>(null);
   const [activeSection, setActiveSection] = useState<string>('home');
+
+  const openHiddenAdmin = useCallback(() => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setShowWelcome(false);
+    setViewMode('admin');
+  }, []);
+
+  const closeHiddenAdmin = useCallback(() => {
+    setViewMode('public');
+    if (window.location.hash.toLowerCase() === '#admin') {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
+  }, []);
 
   const loadPortfolioData = useCallback(async () => {
     try {
@@ -39,6 +61,32 @@ export default function App() {
   useEffect(() => {
     loadPortfolioData();
   }, [loadPortfolioData]);
+
+  // Listen for hidden admin triggers: #admin URL hash or Ctrl/Cmd + Shift + A
+  useEffect(() => {
+    const onHashChange = () => {
+      if (isAdminRouteRequested()) {
+        openHiddenAdmin();
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'a') {
+        e.preventDefault();
+        setViewMode((prev) => {
+          if (prev === 'admin') return 'public';
+          setShowWelcome(false);
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+          return 'admin';
+        });
+      }
+    };
+    window.addEventListener('hashchange', onHashChange);
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      window.removeEventListener('hashchange', onHashChange);
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [openHiddenAdmin]);
 
   // Track active section during scroll
   useEffect(() => {
@@ -140,7 +188,7 @@ export default function App() {
               authToken={authToken}
               onAuthTokenChange={setAuthToken}
               onPortfolioUpdated={loadPortfolioData}
-              onClose={() => setViewMode('public')}
+              onClose={closeHiddenAdmin}
             />
           </motion.div>
         ) : (
@@ -156,10 +204,6 @@ export default function App() {
               brandName={portfolio.hero.brandName}
               activeSection={activeSection}
               onNavigateSection={scrollToSection}
-              onOpenAdmin={() => {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-                setViewMode('admin');
-              }}
             />
 
             <main>
@@ -184,10 +228,7 @@ export default function App() {
             <Footer
               brandName={portfolio.hero.brandName}
               onNavigateSection={scrollToSection}
-              onOpenAdmin={() => {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-                setViewMode('admin');
-              }}
+              onSecretAdminTrigger={openHiddenAdmin}
             />
 
             <LightboxModal

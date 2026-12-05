@@ -14,11 +14,10 @@ const PAGE_SIZE = 6;
 interface ProjectCardProps {
   project: PortfolioProject;
   index: number;
-  featured: boolean;
   onSelect: (project: PortfolioProject) => void;
 }
 
-function ProjectCard({ project, index, featured, onSelect }: ProjectCardProps) {
+function ProjectCard({ project, index, onSelect }: ProjectCardProps) {
   const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
@@ -30,16 +29,15 @@ function ProjectCard({ project, index, featured, onSelect }: ProjectCardProps) {
 
   return (
     <motion.article
-      layout
-      initial={{ opacity: 0, y: 28 }}
+      initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.12 }}
+      viewport={{ once: true, amount: 0.1 }}
       transition={{
-        duration: 0.5,
-        delay: Math.min((index % 6) * 0.06, 0.3),
+        duration: 0.45,
+        delay: Math.min((index % 6) * 0.05, 0.25),
         ease: [0.16, 1, 0.3, 1],
       }}
-      className={featured ? 'md:col-span-2' : 'md:col-span-1'}
+      className="break-inside-avoid mb-6 inline-block w-full"
     >
       <button
         type="button"
@@ -47,22 +45,18 @@ function ProjectCard({ project, index, featured, onSelect }: ProjectCardProps) {
         onClick={() => onSelect(project)}
         className="group relative flex w-full flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white text-left shadow-[0_10px_30px_rgba(15,23,42,0.05)] transition-all duration-200 hover:border-blue-500/60 hover:shadow-[0_18px_40px_rgba(37,99,235,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
       >
-        <div
-          className={`relative w-full overflow-hidden bg-slate-100 ${
-            featured ? 'aspect-[16/10]' : 'aspect-[4/3]'
-          }`}
-        >
+        <div className="relative w-full overflow-hidden bg-slate-100">
           {!imgError && project.coverImage ? (
-            <motion.img
+            <img
               src={project.coverImage}
               alt={project.title}
               loading="lazy"
               referrerPolicy="no-referrer"
               onError={() => setImgError(true)}
-              className="h-full w-full object-cover transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-105"
+              className="block w-full h-auto transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
             />
           ) : (
-            <div className="flex h-full w-full flex-col items-center justify-center bg-gradient-to-br from-slate-100 via-blue-50 to-slate-200 p-6 text-center">
+            <div className="flex aspect-[4/3] w-full flex-col items-center justify-center bg-gradient-to-br from-slate-100 via-blue-50 to-slate-200 p-6 text-center">
               <span className="font-display text-2xl font-semibold text-blue-600/80">
                 {project.title.slice(0, 2).toUpperCase()}
               </span>
@@ -73,15 +67,15 @@ function ProjectCard({ project, index, featured, onSelect }: ProjectCardProps) {
           {/* Measured Subtle Edge Scrim */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/35 via-transparent to-transparent opacity-60 transition-opacity duration-200 group-hover:opacity-80"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/30 via-transparent to-transparent opacity-55 transition-opacity duration-200 group-hover:opacity-75"
           />
 
-          <div className="absolute top-4 right-4 flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-slate-950/65 text-white backdrop-blur-md opacity-0 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
+          <div className="absolute top-3.5 right-3.5 flex h-9 w-9 items-center justify-center rounded-full border border-white/40 bg-slate-950/65 text-white backdrop-blur-md opacity-0 translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:translate-y-0">
             <ArrowUpRight className="h-4 w-4" />
           </div>
         </div>
 
-        <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
+        <div className="flex flex-1 flex-col justify-between p-5">
           <div>
             {/* Zero-Pill Unboxed Metadata Line */}
             <div className="flex flex-wrap items-center gap-2 text-xs text-slate-500">
@@ -100,11 +94,11 @@ function ProjectCard({ project, index, featured, onSelect }: ProjectCardProps) {
               )}
             </div>
 
-            <h3 className="mt-2 text-lg sm:text-xl font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-blue-700">
+            <h3 className="mt-2 text-base sm:text-lg font-semibold tracking-tight text-slate-900 transition-colors group-hover:text-blue-700">
               {project.title}
             </h3>
 
-            <p className="mt-2 line-clamp-2 text-sm leading-relaxed text-slate-600">
+            <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-slate-600">
               {project.description}
             </p>
           </div>
@@ -179,7 +173,7 @@ export function PortfolioSection({
               Karya Pilihan
             </h2>
             <p className="text-sm text-slate-600">
-              Ketuk karya untuk melihat detail foto dalam layar penuh.
+              Ketuk karya untuk melihat detail foto dalam ukuran penuh.
             </p>
           </div>
 
@@ -239,7 +233,7 @@ export function PortfolioSection({
           </div>
         </div>
 
-        {/* Portfolio Grid */}
+        {/* Natural-Dimension Masonry Gallery */}
         {visibleProjects.length === 0 ? (
           <div className="mt-14 rounded-2xl border border-slate-200 bg-white p-12 text-center shadow-sm">
             <p className="text-base font-medium text-slate-800">
@@ -260,13 +254,12 @@ export function PortfolioSection({
             </button>
           </div>
         ) : (
-          <div className="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="mt-10 columns-1 sm:columns-2 lg:columns-3 gap-6">
             {visibleProjects.map((project, idx) => (
               <ProjectCard
                 key={project.id}
                 project={project}
                 index={idx}
-                featured={idx === 0 && activeCategory === 'Semua' && !searchQuery}
                 onSelect={onSelectProject}
               />
             ))}
