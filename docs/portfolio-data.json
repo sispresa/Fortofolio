@@ -9,8 +9,8 @@
       "Web Developer"
     ],
     "welcomeMessage": "Selamat Datang",
-    "shortBio": "Halo, saya M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.",
-    "avatarUrl": "./media/hero-avatar-mxapy4f2-y9vw.jpg",
+    "shortBio": "Halo, saya  M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.",
+    "avatarUrl": "./media/hero-avatar-mxaq4htb-hvhz.jpg",
     "hoverAvatarUrl": "",
     "primaryCtaLabel": "Lihat Karya",
     "secondaryCtaLabel": "Hubungi Saya",
@@ -73,6 +73,25 @@
     "Web Developer"
   ],
   "projects": [
+    {
+      "id": "proj-dbc464eb-139c-4a77-a1d0-e18c161af1fb",
+      "title": "Menatap Senja dari Balik Bayang, Hening di Penghujung Hari, atau Jeda di Bawah Langit Jingga.",
+      "description": "Foto ini memperlihatkan siluet seorang individu berambut pendek yang tampak dari belakang, duduk atau berdiri tenang menghadap langit senja melalui bingkai bukaan ruangan yang gelap. Di hadapannya terbentang langit sore dengan gradasi warna lembut dari biru keabu-abuan menuju semburat jingga hangat di cakrawala, berpadu dengan bayangan atap rumah, pepohonan, serta dinding bangunan di sisi kanan yang sedikit tersorot cahaya senja. Bingkai gelap di sekelilingnya menciptakan efek framing alami yang memusatkan perhatian pada siluet tersebut, menghadirkan suasana hening, teduh, dan penuh perenungan. ",
+      "category": "Fotografi",
+      "date": "2026-12-05",
+      "client": "",
+      "coverImage": "./media/menatap-senja-dari-balik-bayang--mxaq4ikt-a1n2.jpg",
+      "images": [
+        {
+          "id": "img-4f889ac1-f55e-4a9b-ba93-593b79edef16",
+          "url": "./media/menatap-senja-dari-balik-bayang--mxaq4ikt-a1n2.jpg",
+          "caption": ""
+        }
+      ],
+      "sortOrder": -3,
+      "createdAt": "2026-12-05T18:05:59.059Z",
+      "updatedAt": "2026-12-05T18:05:59.059Z"
+    },
     {
       "id": "proj-3731b7dc-a2f0-49ae-a1c4-73697eeaee5b",
       "title": "Menemukan Inspirasi di Rak Buku Pengembangan Diri",
