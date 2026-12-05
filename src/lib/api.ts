@@ -9,6 +9,26 @@ import type {
   ProjectImage,
   SocialLinks,
 } from '../types/portfolio';
+import {
+  addStaticCategory,
+  createStaticProject,
+  deleteStaticMessage,
+  deleteStaticProject,
+  getStaticAdminOverview,
+  getStaticAuthStatus,
+  getStaticPortfolio,
+  loginStaticAdmin,
+  markStaticMessageRead,
+  readFilesAsDataUrls,
+  removeStaticCategory,
+  reorderStaticProjects,
+  saveStaticContactMessage,
+  setupStaticAdminPassword,
+  updateStaticAbout,
+  updateStaticHero,
+  updateStaticProject,
+  updateStaticSocial,
+} from './staticFallback';
 
 export interface UploadedFileItem {
   id: string;
@@ -27,6 +47,9 @@ const ALLOWED_TYPES = new Set([
   'image/avif',
 ]);
 
+// Tracks whether Express backend (/api/*) is reachable; falls back cleanly on static hosts (GitHub Pages/Netlify/Vercel)
+let backendAvailable: boolean | null = null;
+
 export function validateImageFiles(files: File[]): string | null {
   if (!files.length) return 'Pilih minimal 1 file gambar.';
   for (const file of files) {
@@ -41,6 +64,10 @@ export function validateImageFiles(files: File[]): string | null {
 }
 
 async function parseJson<T>(res: Response): Promise<T> {
+  const contentType = res.headers.get('content-type') || '';
+  if (!contentType.includes('application/json')) {
+    throw new Error('NON_JSON_RESPONSE');
+  }
   const data = await res.json().catch(() => ({}));
   if (!res.ok) {
     const message =
@@ -53,8 +80,18 @@ async function parseJson<T>(res: Response): Promise<T> {
 }
 
 export async function fetchPortfolio(): Promise<PortfolioPublicData> {
-  const res = await fetch('/api/portfolio');
-  return parseJson<PortfolioPublicData>(res);
+  if (backendAvailable === false) {
+    return getStaticPortfolio();
+  }
+  try {
+    const res = await fetch('/api/portfolio');
+    const data = await parseJson<PortfolioPublicData>(res);
+    backendAvailable = true;
+    return data;
+  } catch {
+    backendAvailable = false;
+    return getStaticPortfolio();
+  }
 }
 
 export async function sendContactMessage(payload: {
@@ -62,15 +99,26 @@ export async function sendContactMessage(payload: {
   email: string;
   message: string;
 }): Promise<{ ok: boolean; id: string }> {
-  const res = await fetch('/api/contact', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(payload),
-  });
-  return parseJson<{ ok: boolean; id: string }>(res);
+  if (backendAvailable === false) {
+    return saveStaticContactMessage(payload);
+  }
+  try {
+    const res = await fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    return await parseJson<{ ok: boolean; id: string }>(res);
+  } catch {
+    backendAvailable = false;
+    return saveStaticContactMessage(payload);
+  }
 }
 
 export async function fetchAuthStatus(token: string | null): Promise<AuthStatusResponse> {
+  if (backendAvailable === false) {
+    return getStaticAuthStatus(token);
+  }
   const headers: Record<string, string> = {};
   if (token) headers.Authorization = `Bearer ${token}`;
   const res = await fetch('/api/auth/status', { headers });
@@ -78,6 +126,9 @@ export async function fetchAuthStatus(token: string | null): Promise<AuthStatusR
 }
 
 export async function setupAdminPassword(password: string): Promise<{ token: string }> {
+  if (backendAvailable === false) {
+    return setupStaticAdminPassword(password);
+  }
   const res = await fetch('/api/auth/setup', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -87,6 +138,9 @@ export async function setupAdminPassword(password: string): Promise<{ token: str
 }
 
 export async function loginAdmin(password: string): Promise<{ token: string }> {
+  if (backendAvailable === false) {
+    return loginStaticAdmin(password);
+  }
   const res = await fetch('/api/auth/login', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -96,7 +150,7 @@ export async function loginAdmin(password: string): Promise<{ token: string }> {
 }
 
 export async function logoutAdmin(token: string | null): Promise<void> {
-  if (!token) return;
+  if (!token || backendAvailable === false) return;
   await fetch('/api/auth/logout', {
     method: 'POST',
     headers: { Authorization: `Bearer ${token}` },
@@ -107,6 +161,9 @@ export async function fetchAdminOverview(token: string): Promise<{
   stats: AdminStats;
   messages: ContactMessage[];
 }> {
+  if (backendAvailable === false) {
+    return getStaticAdminOverview();
+  }
   const res = await fetch('/api/admin/overview', {
     headers: { Authorization: `Bearer ${token}` },
   });
@@ -118,13 +175,16 @@ export function uploadImagesWithProgress(
   token: string,
   onProgress: (percent: number) => void
 ): Promise<UploadedFileItem[]> {
-  return new Promise((resolve, reject) => {
-    const validationError = validateImageFiles(files);
-    if (validationError) {
-      reject(new Error(validationError));
-      return;
-    }
+  const validationError = validateImageFiles(files);
+  if (validationError) {
+    return Promise.reject(new Error(validationError));
+  }
 
+  if (backendAvailable === false) {
+    return readFilesAsDataUrls(files, onProgress);
+  }
+
+  return new Promise((resolve, reject) => {
     const formData = new FormData();
     files.forEach((file) => {
       formData.append('files', file);
@@ -178,6 +238,9 @@ export async function createProject(
     images: ProjectImage[];
   }
 ): Promise<{ project: PortfolioProject; categories: string[] }> {
+  if (backendAvailable === false) {
+    return createStaticProject(payload);
+  }
   const res = await fetch('/api/projects', {
     method: 'POST',
     headers: {
@@ -202,6 +265,9 @@ export async function updateProject(
     images: ProjectImage[];
   }
 ): Promise<{ project: PortfolioProject; categories: string[] }> {
+  if (backendAvailable === false) {
+    return updateStaticProject(id, payload);
+  }
   const res = await fetch(`/api/projects/${encodeURIComponent(id)}`, {
     method: 'PUT',
     headers: {
@@ -217,6 +283,9 @@ export async function reorderProjects(
   token: string,
   orderedIds: string[]
 ): Promise<{ projects: PortfolioProject[] }> {
+  if (backendAvailable === false) {
+    return reorderStaticProjects(orderedIds);
+  }
   const res = await fetch('/api/projects/reorder', {
     method: 'PATCH',
     headers: {
@@ -229,6 +298,9 @@ export async function reorderProjects(
 }
 
 export async function deleteProject(token: string, id: string): Promise<{ ok: boolean }> {
+  if (backendAvailable === false) {
+    return deleteStaticProject(id);
+  }
   const res = await fetch(`/api/projects/${encodeURIComponent(id)}`, {
     method: 'DELETE',
     headers: { Authorization: `Bearer ${token}` },
@@ -240,6 +312,9 @@ export async function addCategory(
   token: string,
   name: string
 ): Promise<{ categories: string[] }> {
+  if (backendAvailable === false) {
+    return addStaticCategory(name);
+  }
   const res = await fetch('/api/categories', {
     method: 'POST',
     headers: {
@@ -255,6 +330,9 @@ export async function removeCategory(
   token: string,
   name: string
 ): Promise<{ categories: string[] }> {
+  if (backendAvailable === false) {
+    return removeStaticCategory(name);
+  }
   const res = await fetch(`/api/categories/${encodeURIComponent(name)}`, {
     method: 'DELETE',
     headers: { Authorization: `Bearer ${token}` },
@@ -266,6 +344,9 @@ export async function updateHeroProfile(
   token: string,
   hero: HeroContent
 ): Promise<{ hero: HeroContent }> {
+  if (backendAvailable === false) {
+    return updateStaticHero(hero);
+  }
   const res = await fetch('/api/profile/hero', {
     method: 'PUT',
     headers: {
@@ -281,6 +362,9 @@ export async function updateAboutProfile(
   token: string,
   about: AboutContent
 ): Promise<{ about: AboutContent }> {
+  if (backendAvailable === false) {
+    return updateStaticAbout(about);
+  }
   const res = await fetch('/api/profile/about', {
     method: 'PUT',
     headers: {
@@ -296,6 +380,9 @@ export async function updateSocialProfile(
   token: string,
   social: SocialLinks
 ): Promise<{ social: SocialLinks }> {
+  if (backendAvailable === false) {
+    return updateStaticSocial(social);
+  }
   const res = await fetch('/api/profile/social', {
     method: 'PUT',
     headers: {
@@ -308,6 +395,10 @@ export async function updateSocialProfile(
 }
 
 export async function markMessageRead(token: string, id: string): Promise<void> {
+  if (backendAvailable === false) {
+    markStaticMessageRead(id);
+    return;
+  }
   const res = await fetch(`/api/messages/${encodeURIComponent(id)}/read`, {
     method: 'PATCH',
     headers: { Authorization: `Bearer ${token}` },
@@ -316,6 +407,10 @@ export async function markMessageRead(token: string, id: string): Promise<void> 
 }
 
 export async function deleteMessage(token: string, id: string): Promise<void> {
+  if (backendAvailable === false) {
+    deleteStaticMessage(id);
+    return;
+  }
   const res = await fetch(`/api/messages/${encodeURIComponent(id)}`, {
     method: 'DELETE',
     headers: { Authorization: `Bearer ${token}` },

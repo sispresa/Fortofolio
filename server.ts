@@ -694,10 +694,10 @@ app.delete('/api/messages/:id', requireAdmin, (req, res) => {
 // ========================
 
 async function startServer() {
-  const isProd = process.env.NODE_ENV === 'production';
+  const isDev = process.env.NODE_ENV === 'development';
   const distDir = path.resolve(process.cwd(), 'dist');
 
-  if (isProd && fs.existsSync(distDir)) {
+  if (!isDev && fs.existsSync(distDir)) {
     app.use(express.static(distDir));
     app.get('*', (_req, res) => {
       res.sendFile(path.join(distDir, 'index.html'));
