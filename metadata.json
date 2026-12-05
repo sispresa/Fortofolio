@@ -1,0 +1,6 @@
+{
+  "name": "Personal Creative Portfolio",
+  "description": "Website portofolio kreatif modern dan futuristik dengan galeri interaktif, animasi smooth, lightbox layar penuh, serta Admin Dashboard lengkap untuk pengelolaan karya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,189 @@
+{
+  "hero": {
+    "brandName": "M. Hairul Jesri",
+    "ownerName": "M. Hairul Jesri",
+    "profession": "Fotografi · Desain · Web Developer",
+    "rotatingRoles": [
+      "Fotografi",
+      "Desain",
+      "Web Developer"
+    ],
+    "welcomeMessage": "Selamat Datang",
+    "shortBio": "Halo, saya M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.",
+    "avatarUrl": "/src/assets/images/hero_creative_portrait_1796485462845.jpg",
+    "hoverAvatarUrl": "",
+    "primaryCtaLabel": "Lihat Karya",
+    "secondaryCtaLabel": "Hubungi Saya",
+    "availabilityText": "Tersedia untuk kolaborasi kreatif"
+  },
+  "about": {
+    "fullName": "M. Hairul Jesri",
+    "headline": "Simpel, presisi, dan berkarakter.",
+    "bio": "Saya M. Hairul Jesri, fokus pada fotografi visual, desain kreatif, dan pengembangan web modern. Mengutamakan tampilan yang rapi dan pesan yang langsung tersampaikan.",
+    "profileImageUrl": "/src/assets/images/hero_creative_portrait_1796485462845.jpg",
+    "location": "Indonesia",
+    "skills": [
+      "Fotografi",
+      "Desain",
+      "Web Developer"
+    ],
+    "hobbies": [
+      "Fotografi Jalanan",
+      "Desain UI/UX",
+      "Eksplorasi Web"
+    ],
+    "experiences": [],
+    "organizations": [
+      {
+        "id": "org-1",
+        "role": "Koordinator Media & Kreatif",
+        "organization": "Himpunan Mahasiswa",
+        "period": "2022 — 2024",
+        "description": "Mengelola publikasi visual dan dokumentasi organisasi."
+      },
+      {
+        "id": "org-2",
+        "role": "Anggota Aktif",
+        "organization": "Komunitas Fotografi & Desain",
+        "period": "2020 — Sekarang",
+        "description": "Kolaborasi pameran karya dan diskusi desain."
+      }
+    ],
+    "education": [
+      {
+        "id": "edu-1",
+        "degree": "Pendidikan Tinggi / Sarjana",
+        "institution": "Perguruan Tinggi",
+        "period": "2020 — 2024"
+      },
+      {
+        "id": "edu-2",
+        "degree": "Sekolah Menengah Atas",
+        "institution": "SMA / SMK",
+        "period": "2017 — 2020"
+      }
+    ]
+  },
+  "social": {
+    "email": "mjesrikhirul@gmail.com",
+    "whatsapp": "https://wa.me/6281234567890",
+    "instagram": "https://instagram.com/",
+    "github": "https://github.com/",
+    "linkedin": "https://linkedin.com/",
+    "behance": ""
+  },
+  "categories": [
+    "Fotografi",
+    "Desain",
+    "Web Developer"
+  ],
+  "projects": [
+    {
+      "id": "proj-noir-pavilion",
+      "title": "Noir Pavilion — Blue Hour Series",
+      "description": "Eksplorasi fotografi arsitektural pada paviliun beton minimalis saat senja biru. Memanfaatkan refleksi air tenang dan garis pencahayaan kobalt untuk menonjolkan geometri brutalist modern.",
+      "category": "Fotografi",
+      "date": "2026-10-14",
+      "coverImage": "/src/assets/images/project_architecture_noir_1796485463542.jpg",
+      "images": [
+        {
+          "id": "img-1a",
+          "url": "/src/assets/images/project_architecture_noir_1796485463542.jpg",
+          "caption": "Fasad utama paviliun dengan pantulan simetris di atas kolam obsidian."
+        },
+        {
+          "id": "img-1b",
+          "url": "/src/assets/images/project_kinetic_cinema_1796485465207.jpg",
+          "caption": "Studi pencahayaan atrium interior dengan berkas cahaya alami."
+        }
+      ],
+      "client": "Nordic Spatial Museum",
+      "sortOrder": 0,
+      "createdAt": "2026-12-05T15:49:43.872Z",
+      "updatedAt": "2026-12-05T15:49:43.872Z"
+    },
+    {
+      "id": "proj-aura-spatial",
+      "title": "Aura Spatial Hardware & Interface",
+      "description": "Perancangan desain industrial dan antarmuka kontroler audio spasial berbahan anodized aluminium hitam pekat dengan dial presisi bercahaya elektrik.",
+      "category": "Desain",
+      "date": "2026-08-22",
+      "coverImage": "/src/assets/images/project_spatial_ui_1796485464629.jpg",
+      "images": [
+        {
+          "id": "img-2a",
+          "url": "/src/assets/images/project_spatial_ui_1796485464629.jpg",
+          "caption": "Unit prototipe perangkat keras Aura Spatial dengan pencahayaan rim studio."
+        }
+      ],
+      "client": "Aura Acoustics",
+      "sortOrder": 1,
+      "createdAt": "2026-12-05T15:49:43.872Z",
+      "updatedAt": "2026-12-05T15:49:43.872Z"
+    },
+    {
+      "id": "proj-silver-drape",
+      "title": "Chiaroscuro Metallic Editorial",
+      "description": "Seri fotografi fashion avant-garde yang mengeksplorasi kontras antara tekstur kain metalik perak dan latar gelap obsidian menggunakan teknik pencahayaan chiaroscuro.",
+      "category": "Fotografi",
+      "date": "2026-06-05",
+      "coverImage": "/src/assets/images/project_editorial_fashion_1796485464099.jpg",
+      "images": [
+        {
+          "id": "img-3a",
+          "url": "/src/assets/images/project_editorial_fashion_1796485464099.jpg",
+          "caption": "Siluet patung kain metalik dengan pencahayaan studio satu arah."
+        }
+      ],
+      "client": "Vanguard Atelier",
+      "sortOrder": 2,
+      "createdAt": "2026-12-05T15:49:43.872Z",
+      "updatedAt": "2026-12-05T15:49:43.872Z"
+    },
+    {
+      "id": "proj-aurora-identity",
+      "title": "Aurora Monograph & Brand System",
+      "description": "Sistem identitas visual menyeluruh meliputi desain buku monograf, kemasan matte premium, serta bahasa tipografi geometris untuk label gaya hidup kontemporer.",
+      "category": "Web Developer",
+      "date": "2026-04-18",
+      "coverImage": "/src/assets/images/project_digital_brand_1796485464151.jpg",
+      "images": [
+        {
+          "id": "img-4a",
+          "url": "/src/assets/images/project_digital_brand_1796485464151.jpg",
+          "caption": "Sistem kemasan dan buku monograf edisi terbatas Aurora."
+        }
+      ],
+      "client": "Aurora Collective",
+      "sortOrder": 3,
+      "createdAt": "2026-12-05T15:49:43.872Z",
+      "updatedAt": "2026-12-05T15:49:43.872Z"
+    },
+    {
+      "id": "proj-kinetic-atrium",
+      "title": "Kinetic Light — Anamorphic Short Film",
+      "description": "Penyutradaraan visual dan sinematografi film pendek eksperimental dengan rasio anamorfik, memadukan kabut volumetrik dan arsitektur monumental.",
+      "category": "Fotografi",
+      "date": "2026-02-11",
+      "coverImage": "/src/assets/images/project_kinetic_cinema_1796485465207.jpg",
+      "images": [
+        {
+          "id": "img-5a",
+          "url": "/src/assets/images/project_kinetic_cinema_1796485465207.jpg",
+          "caption": "Adegan pembuka di atrium utama dengan sinar cahaya kobalt vertikal."
+        },
+        {
+          "id": "img-5b",
+          "url": "/src/assets/images/project_architecture_noir_1796485463542.jpg",
+          "caption": "Eksterior lokasi pengambilan gambar saat senja."
+        }
+      ],
+      "client": "Kinema Lab",
+      "sortOrder": 4,
+      "createdAt": "2026-12-05T15:49:43.872Z",
+      "updatedAt": "2026-12-05T15:49:43.872Z"
+    }
+  ],
+  "messages": [],
+  "adminCredentialHash": null
+}
