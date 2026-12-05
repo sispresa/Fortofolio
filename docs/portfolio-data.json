@@ -10,7 +10,7 @@
     ],
     "welcomeMessage": "Selamat Datang",
     "shortBio": "Halo, saya M. Hairul Jesri. Menghadirkan karya visual, desain antarmuka, dan website modern yang simpel, elegan, serta nyaman dinikmati.",
-    "avatarUrl": "./media/hero-avatar-mxap5xxk-d83t.jpg",
+    "avatarUrl": "./media/hero-portrait.jpg",
     "hoverAvatarUrl": "",
     "primaryCtaLabel": "Lihat Karya",
     "secondaryCtaLabel": "Hubungi Saya",
@@ -77,5 +77,54 @@
     "Desain",
     "Web Developer"
   ],
-  "projects": []
+  "projects": [
+    {
+      "id": "proj-3731b7dc-a2f0-49ae-a1c4-73697eeaee5b",
+      "title": "Menemukan Inspirasi di Rak Buku Pengembangan Diri",
+      "description": "Suasana hangat di sudut toko buku yang dipenuhi beragam tumpukan dan rak bacaan pengembangan diri, finansial, psikologi, serta keseharian—mulai dari judul klasik hingga buku best seller—menghadirkan banyak sudut pandang baru untuk menemani proses belajar dan bertumbuh setiap hari",
+      "category": "Fotografi",
+      "date": "2026-12-05",
+      "client": "",
+      "coverImage": "./media/menemukan-inspirasi-di-rak-buku--mxapebcp-usww.jpg",
+      "images": [
+        {
+          "id": "img-974172bc-35e4-4211-a5b2-faee3bf173a8",
+          "url": "./media/menemukan-inspirasi-di-rak-buku--mxapebcp-usww.jpg",
+          "caption": ""
+        }
+      ],
+      "sortOrder": -2,
+      "createdAt": "2026-12-05T17:45:02.246Z",
+      "updatedAt": "2026-12-05T17:45:02.246Z"
+    },
+    {
+      "id": "proj-aa1b7560-d500-42d8-bc73-e81e77c37700",
+      "title": "Menemukan Inspirasi di Rak Buku Pengembangan Diri",
+      "description": "Suasana hangat di sudut toko buku yang dipenuhi beragam tumpukan dan rak bacaan pengembangan diri, finansial, psikologi, serta keseharian—mulai dari judul klasik hingga buku best seller—menghadirkan banyak sudut pandang baru untuk menemani proses belajar dan bertumbuh setiap hari",
+      "category": "Fotografi",
+      "date": "2026-12-05",
+      "client": "",
+      "coverImage": "./media/menemukan-inspirasi-di-rak-buku--mxapecra-b4z0.jpg",
+      "images": [
+        {
+          "id": "img-08b587c1-5c00-497e-93cc-95ca09a15159",
+          "url": "./media/menemukan-inspirasi-di-rak-buku--mxapecra-b4z0.jpg",
+          "caption": ""
+        },
+        {
+          "id": "img-06303d69-b8fb-4756-9be9-ea2fe20a5db0",
+          "url": "./media/menemukan-inspirasi-di-rak-buku--mxapee67-tzin.jpg",
+          "caption": ""
+        },
+        {
+          "id": "img-17734470-0e48-47c6-ae29-420c57d1c9b4",
+          "url": "./media/menemukan-inspirasi-di-rak-buku--mxapeeyz-3hme.jpg",
+          "caption": ""
+        }
+      ],
+      "sortOrder": -1,
+      "createdAt": "2026-12-05T17:43:52.464Z",
+      "updatedAt": "2026-12-05T17:43:52.464Z"
+    }
+  ]
 }
