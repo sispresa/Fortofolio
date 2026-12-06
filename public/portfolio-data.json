@@ -74,6 +74,44 @@
   ],
   "projects": [
     {
+      "id": "proj-43c52674-20d4-46fd-95e6-1a55f97f7195",
+      "title": "Jalur Setapak di Bawah Rindang Palem",
+      "description": "Jalur Setapak di Bawah Rindang Palem",
+      "category": "Fotografi",
+      "date": "2026-12-06",
+      "client": "",
+      "coverImage": "./media/jalur-setapak-di-bawah-rindang-p-mxb5eez7-antg.jpg",
+      "images": [
+        {
+          "id": "img-5d7ae628-e1ec-4f8c-87c3-5672f03c4e7d",
+          "url": "./media/jalur-setapak-di-bawah-rindang-p-mxb5eez7-antg.jpg",
+          "caption": ""
+        }
+      ],
+      "sortOrder": -7,
+      "createdAt": "2026-12-06T01:13:20.471Z",
+      "updatedAt": "2026-12-06T01:13:20.471Z"
+    },
+    {
+      "id": "proj-98eccc0b-5823-4d24-9b8b-53348f3bc7a4",
+      "title": "Senja Merah di Balik Bayang Pilar",
+      "description": "Foto ini menangkap suasana senja yang muram dan tenang dengan langit berwarna jingga kemerahan yang pekat di balik siluet gelap pilar bangunan, atap rumah, serta pohon palem yang berdiri di kejauhan, sementara satu lampu jalan menyala kuning hangat di tengah redupnya cahaya malam yang mulai turun.  ",
+      "category": "Fotografi",
+      "date": "2026-12-06",
+      "client": "",
+      "coverImage": "./media/senja-merah-di-balik-bayang-pila-mxb5egb9-qjs9.jpg",
+      "images": [
+        {
+          "id": "img-516cb8eb-4782-4209-a11d-c8a435966992",
+          "url": "./media/senja-merah-di-balik-bayang-pila-mxb5egb9-qjs9.jpg",
+          "caption": ""
+        }
+      ],
+      "sortOrder": -6,
+      "createdAt": "2026-12-06T01:11:06.236Z",
+      "updatedAt": "2026-12-06T01:11:06.236Z"
+    },
+    {
       "id": "proj-e6f3973f-bbd7-42d9-88e2-14a3b564b257",
       "title": "Pesona Senja di Masjid Apung Ziyadatul Abrar, Pantai Siring Pagatan",
       "description": "Berdiri megah di atas perairan kawasan Pantai Siring Pagatan, Kabupaten Tanah Bumbu, Kalimantan Selatan, Masjid Apung Ziyadatul Abrar menghadirkan perpaduan unik antara arsitektur bernuansa maritim dan suasana pesisir yang menenangkan. Menjelang senja, cahaya hangat dari dalam bangunan mulai berpadu dengan semburat langit sore dan deburan ombak yang lembut.\n​Dari tepi pantai berpasir, deretan kursi santai serta bingkai ranting pepohonan di sisi depan menambah kedalaman visual sekaligus menghadirkan nuansa akrab bagi siapa saja yang singgah. Spot ini tidak hanya menarik sebagai destinasi wisata religi dan panorama pesisir di Tanah Bumbu, tetapi juga menjadi ruang rehat yang pas untuk menikmati ketenangan sore hari bersama keluarga atau sahabat.",
