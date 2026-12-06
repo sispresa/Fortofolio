@@ -74,23 +74,61 @@
   ],
   "projects": [
     {
-      "id": "proj-43c52674-20d4-46fd-95e6-1a55f97f7195",
-      "title": "Jalur Setapak di Bawah Rindang Palem",
-      "description": "Jalur Setapak di Bawah Rindang Palem",
+      "id": "proj-6f86abbb-c7fd-40bf-9c33-5d677b44de28",
+      "title": "Sudut Cerita di Rak Kayu atau Dunia Fantasi dalam Cahaya Hangat  ",
+      "description": "Foto ini menampilkan deretan rak buku kayu bergaya bertingkat atau asimetris di sebuah toko buku atau ruang baca yang diterangi cahaya hangat kekuningan dari bagian atas. Berbagai buku berbahasa Inggris—termasuk seri fantasi seperti The Chronicles of Narnia serta novel romansa dan fiksi lainnya—dipajang menghadap ke depan di masing-masing kompartemen kayu.  \n​Sudut pengambilan gambar dari samping memperlihatkan barisan rak serupa yang memanjang ke kejauhan di atas lantai keramik putih terang, menciptakan kesan rapi, hangat, dan mengundang untuk dijelajahi.  ",
       "category": "Fotografi",
       "date": "2026-12-06",
       "client": "",
-      "coverImage": "./media/jalur-setapak-di-bawah-rindang-p-mxb5eez7-antg.jpg",
+      "coverImage": "./media/sudut-cerita-di-rak-kayu-atau-du-mxb5qkv9-mokr.jpg",
       "images": [
         {
-          "id": "img-5d7ae628-e1ec-4f8c-87c3-5672f03c4e7d",
-          "url": "./media/jalur-setapak-di-bawah-rindang-p-mxb5eez7-antg.jpg",
-          "caption": "Foto ini memperlihatkan suasana sebuah taman atau area hijau yang teduh di bawah langit cerah keabu-abuan. Sebuah jalur setapak berubin membentang membelah halaman berumput dan sebagian tanah terbuka, diapit oleh tanaman hias, semak terpangkas, serta deretan pohon palem yang menjulang tinggi. Di bagian tengah hingga kejauhan terlihat air mancur gelap, papan informasi kosong, pepohonan rindang, dan tepi jalan raya di balik area taman. "
+          "id": "img-4af81d0d-aacc-4229-ada4-78b4b20f2de9",
+          "url": "./media/sudut-cerita-di-rak-kayu-atau-du-mxb5qkv9-mokr.jpg",
+          "caption": ""
+        }
+      ],
+      "sortOrder": -9,
+      "createdAt": "2026-12-06T01:23:01.400Z",
+      "updatedAt": "2026-12-06T01:23:01.400Z"
+    },
+    {
+      "id": "proj-d543e7fc-f020-4447-abea-3a38c4840c2c",
+      "title": "Menatap Sunyi dari Puncak atau Jejak Kabut di Antara Bukit ",
+      "description": "Foto ini menampilkan seseorang yang difoto dari arah belakang saat berdiri di atas ketinggian, memandang hamparan perbukitan dan lembah yang luas. Sosok tersebut tampak mengenakan jaket atau hoodie gelap dan topi, dengan pepohonan serta semak menghiasi bagian bawah dan sisi kiri bingkai.  \n​Di kejauhan, gugusan perbukitan berlapis tampak samar tertutup kabut tipis di beberapa titik. Langit mendung dengan gradasi abu-abu keperakan dan semburat cahaya pucat di sisi kiri memberi kesan sunyi, kontemplatif, dan tenang, seperti suasana pagi hari atau menjelang senja.  ",
+      "category": "Fotografi",
+      "date": "2026-12-06",
+      "client": "",
+      "coverImage": "./media/menatap-sunyi-dari-puncak-atau-j-mxb5qm4a-on3n.jpg",
+      "images": [
+        {
+          "id": "img-cf0357bd-f8a7-425f-915e-cbd339bcce60",
+          "url": "./media/menatap-sunyi-dari-puncak-atau-j-mxb5qm4a-on3n.jpg",
+          "caption": ""
+        }
+      ],
+      "sortOrder": -8,
+      "createdAt": "2026-12-06T01:19:34.566Z",
+      "updatedAt": "2026-12-06T01:19:34.566Z"
+    },
+    {
+      "id": "proj-bf9950f8-bb7d-4452-ad96-45376cce5983",
+      "title": "Jalur Setapak di Bawah Rindang Palem",
+      "description": "Foto ini memperlihatkan suasana sebuah taman atau area hijau yang teduh di bawah langit cerah keabu-abuan. Sebuah jalur setapak berubin membentang membelah halaman berumput dan sebagian tanah terbuka, diapit oleh tanaman hias, semak terpangkas, serta deretan pohon palem yang menjulang tinggi. Di bagian tengah hingga kejauhan terlihat air mancur gelap, papan informasi kosong, pepohonan rindang, dan tepi jalan raya di balik area taman. ",
+      "category": "Fotografi",
+      "date": "2026-12-06",
+      "client": "",
+      "coverImage": "./media/jalur-setapak-di-bawah-rindang-p-mxb5qn2h-f96h.jpg",
+      "images": [
+        {
+          "id": "img-2da57785-876a-43ba-90e9-adbd2326667e",
+          "url": "./media/jalur-setapak-di-bawah-rindang-p-mxb5qn2h-f96h.jpg",
+          "caption": ""
         }
       ],
       "sortOrder": -7,
-      "createdAt": "2026-12-06T01:13:20.471Z",
-      "updatedAt": "2026-12-06T01:16:02.535Z"
+      "createdAt": "2026-12-06T01:18:02.590Z",
+      "updatedAt": "2026-12-06T01:18:02.590Z"
     },
     {
       "id": "proj-98eccc0b-5823-4d24-9b8b-53348f3bc7a4",
